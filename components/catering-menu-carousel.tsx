@@ -47,7 +47,7 @@ export function CateringMenuCarousel({locale}:{locale:Locale}){
   return <Carousel opts={{align:'start',containScroll:'keepSnaps',slidesToScroll:1,loop:false,duration:reducedMotion?0:25}} setApi={setApi} className="catering-carousel" aria-label={c.region} aria-roledescription={c.carousel} onKeyDownCapture={keyboard}>
     <div className="catering-carousel-toolbar"><nav aria-label={c.browse}><div ref={navigation} className="catering-category-nav">
       {categories.map((category,index)=><button type="button" key={category.id} aria-current={active===index?'true':undefined} aria-controls={`catering-card-${category.id}`} onClick={()=>go(index)}>{category.label[locale]}</button>)}
-    </div></nav><div className="catering-carousel-arrows"><CarouselPrevious className="button secondary catering-arrow" aria-label={c.previous}/><CarouselNext className="button secondary catering-arrow" aria-label={c.next}/></div></div>
+    </div></nav></div>
     <CarouselContent className="catering-carousel-track">
       {categories.map((category,index)=>{const Icon=icons[index];return <CarouselItem className="catering-carousel-slide" key={category.id} aria-roledescription={c.card} aria-label={`${category.label[locale]}, ${index+1} / ${categories.length}`}>
         <article className="catering-category catering-menu-card" id={`catering-card-${category.id}`} aria-labelledby={`category-${category.id}`}>
@@ -56,6 +56,7 @@ export function CateringMenuCarousel({locale}:{locale:Locale}){
         </article>
       </CarouselItem>})}
     </CarouselContent>
+    <div className="catering-carousel-arrows"><CarouselPrevious className="button secondary catering-arrow" aria-label={c.previous}/><CarouselNext className="button secondary catering-arrow" aria-label={c.next}/></div>
     <p className="catering-carousel-status" aria-live="polite" aria-atomic="true">{categories[active].label[locale]} <span aria-hidden="true">·</span> {active+1} / {categories.length}</p>
   </Carousel>;
 }

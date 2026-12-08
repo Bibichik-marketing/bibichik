@@ -271,3 +271,18 @@ html[lang="ja"] .history-hero h1,html[lang="ja"] .history-chapter h2{line-break:
 @media(max-width:1000px){.catering-carousel-slide{flex-basis:calc((100% - 24px)/2)}}
 @media(max-width:640px){.catering-carousel-slide{flex-basis:90%}.catering-carousel-track{gap:16px}.catering-menu-card,.catering-addon-card{padding:24px}.catering-carousel-toolbar{gap:10px;align-items:flex-start;flex-wrap:wrap;margin-bottom:18px}.catering-carousel-toolbar nav{flex-basis:100%}.catering-carousel-arrows{margin-left:auto}.catering-category-nav button{padding:10px 14px}.catering-menu-card h3,.catering-addon-card h3{font-size:24px}.catering-inclusions li{padding-block:12px}.catering-hero h1{font-size:40px;line-height:1.15}.catering-hero{padding-block:48px}}
 @media(prefers-reduced-motion:reduce){.catering-page{scroll-behavior:auto}.catering-category-nav{scroll-behavior:auto}}
+
+.catering-enquiry .catering-google-form{background:var(--ink);border-color:var(--ink)}
+.catering-enquiry .catering-google-form:hover{background:var(--cream);border-color:var(--ink);color:var(--ink)}
+
+.catering-enquiry-actions{display:flex;justify-content:center;align-items:stretch;flex-wrap:wrap;gap:16px;margin-top:24px}
+.catering-enquiry-actions .button{margin-top:0}
+@media(max-width:640px){.catering-enquiry-actions .button{width:auto;flex:1 1 240px}}
+
+/* Keep carousel controls in their own row on phones. */
+.catering-carousel{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:24px}
+.catering-carousel-toolbar{grid-column:1;grid-row:1;min-width:0}
+.catering-carousel>.catering-carousel-arrows{grid-column:2;grid-row:1;align-self:start;margin:0}
+.catering-carousel>[data-slot="carousel-content"]{grid-column:1/-1;grid-row:2;min-width:0}
+.catering-carousel-status{grid-column:1/-1;grid-row:3}
+@media(max-width:640px){.catering-carousel{grid-template-columns:minmax(0,1fr);column-gap:0}.catering-carousel-toolbar{grid-column:1;grid-row:1}.catering-carousel>.catering-carousel-arrows{grid-column:1;grid-row:3;justify-self:center;margin-top:20px}.catering-carousel-status{grid-row:4;margin-top:12px}}
