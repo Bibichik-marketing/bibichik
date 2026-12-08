@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import {headers} from 'next/headers';
 import './globals.css';
+import './refinements.css';
 import {Header,Footer} from '@/components/site';
 import {LanguageChrome} from '@/components/language-chrome';
 import {siteOrigin} from '@/lib/site-url';
