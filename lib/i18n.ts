@@ -1,4 +1,5 @@
 import type {Metadata} from 'next';
+import {cateringCopy} from './catering';
 import {koCopy,jaCopy} from './translations-ko-ja';
 import {msCopy} from './translations-ms';
 import {absoluteUrl} from './site-url';
@@ -156,6 +157,7 @@ export function pageMetadata(locale:Locale,title:string,path:string):Metadata{
         ? 'クアラルンプールのニョニャ料理レストラン | BiBiChik'
         : `${title.replaceAll('|', ' ')} | BiBiChik`;
   const description =
+    (path==='/catering'?cateringCopy[locale].metaDescription:undefined) ??
     override?.description ??
     descriptions[locale][path] ??
     copy[locale].meta.description;
