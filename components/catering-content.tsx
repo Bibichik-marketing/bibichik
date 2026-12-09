@@ -18,7 +18,7 @@ export function CateringContent({locale}:{locale:Locale}){
   const c=cateringCopy[locale],occasions=cateringOccasions[locale];
   return <main id="main" className="catering-page">
     <section className="container section catering-hero" aria-labelledby="catering-title">
-      <p className="eyebrow">{c.eyebrow}</p><h1 id="catering-title">{c.heading}</h1><p className="catering-deck">{c.description}</p><p className="catering-service-note">{c.serviceNote}</p><Button href="#party-box">{c.heroCta}</Button>
+      <p className="eyebrow">{c.eyebrow}</p><h1 id="catering-title">{locale==='en'?<>Good Food.<br className="catering-desktop-break"/> <span>Great Gatherings.</span></>:c.heading}</h1><p className="catering-deck">{c.description}</p><p className="catering-service-note">{c.serviceNote}</p><Button href="#party-box">{c.heroCta}</Button>
     </section>
     <section className="container section catering-occasions" aria-labelledby="catering-occasions-title"><h2 id="catering-occasions-title">{occasions.heading}</h2><p className="catering-occasion-note">{occasions.note}</p><div className="catering-occasion-grid">{occasions.items.map((item,i)=><article key={item.title}><Image src={`/assets/catering/${['family','corporate','party'][i]}-provided.webp`} alt={item.title} width={1200} height={800} sizes="(max-width: 640px) 100vw, 33vw"/><h3>{item.title}</h3><p>{item.body}</p></article>)}</div></section>
     <section className="mint section" id="party-box" aria-labelledby="party-box-title"><div className="container">

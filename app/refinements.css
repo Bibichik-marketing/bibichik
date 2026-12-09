@@ -298,3 +298,6 @@ footer{padding-block:40px 20px}.footer-grid{gap:28px}.footer-grid .brand img{wid
 
 .catering-occasion-note{font-size:13px;line-height:1.6;max-width:44rem}
 .catering-occasion-grid article:last-child img{object-position:center 42%}
+
+.catering-desktop-break{display:none}
+@media(min-width:1025px){.catering-desktop-break{display:block}}
