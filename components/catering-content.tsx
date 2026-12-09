@@ -16,7 +16,7 @@ export function CateringContent({locale}:{locale:Locale}){
   const c=cateringCopy[locale];
   return <main id="main" className="catering-page">
     <section className="container section catering-hero" aria-labelledby="catering-title">
-      <p className="eyebrow">{c.eyebrow}</p><h1 id="catering-title">{c.heading}</h1><p className="catering-deck">{c.description}</p><Button href="#party-box">{c.heroCta}</Button>
+      <p className="eyebrow">{c.eyebrow}</p><h1 id="catering-title">{c.heading}</h1><p className="catering-deck">{c.description}</p><p className="catering-service-note">{c.serviceNote}</p><Button href="#party-box">{c.heroCta}</Button>
     </section>
     <section className="mint section" id="party-box" aria-labelledby="party-box-title"><div className="container">
       <div className="catering-package"><div><h2 id="party-box-title">BiBiChik Party Box</h2><p className="eyebrow">{c.subtitle}</p><p className="catering-price">{c.price}</p><p>{c.minimum}<br/>{c.advance}</p></div>
