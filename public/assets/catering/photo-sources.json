@@ -1,0 +1,16 @@
+{
+  "updatedOn": "2026-12-09",
+  "usage": "User-provided illustrative occasion images, cropped to remove black borders.",
+  "family": {
+    "file": "family-provided.webp",
+    "source": "/Users/josephine/Downloads/2/27.png"
+  },
+  "corporate": {
+    "file": "corporate-provided.webp",
+    "source": "/Users/josephine/Downloads/2/26.png"
+  },
+  "party": {
+    "file": "party-provided.webp",
+    "source": "/Users/josephine/Downloads/2/28.png"
+  }
+}
