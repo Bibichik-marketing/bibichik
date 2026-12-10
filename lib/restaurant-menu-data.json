@@ -1,0 +1,4026 @@
+{
+  "sunway": [
+    {
+      "id": "A01",
+      "category": "appetizers",
+      "name": "Otak-Otak",
+      "zh": "娘惹乌达",
+      "prices": [
+        {
+          "amount": 18.8
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "category": "appetizers",
+      "name": "Pie Tee",
+      "zh": "娘惹小金杯",
+      "prices": [
+        {
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "category": "appetizers",
+      "name": "Pulut Kuning with Curry Chicken",
+      "zh": "黄姜糯米饭配咖喱鸡",
+      "prices": [
+        {
+          "amount": 13.8
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "category": "appetizers",
+      "name": "Acar Awak",
+      "zh": "娘惹亚喳",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "category": "appetizers",
+      "name": "Chicken Lohbak",
+      "zh": "五香鸡肉卷",
+      "prices": [
+        {
+          "amount": 18.9
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "category": "appetizers",
+      "name": "Kerabu Mango",
+      "zh": "娘惹凉拌芒果沙拉",
+      "prices": [
+        {
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "id": "D01",
+      "category": "local-delights",
+      "name": "Nasi Lemak Rendang Chicken",
+      "zh": "仁当鸡椰浆饭",
+      "prices": [
+        {
+          "amount": 18.9
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "category": "local-delights",
+      "name": "Nasi Lemak Rendang Wagyu",
+      "zh": "仁当和牛椰浆饭",
+      "prices": [
+        {
+          "amount": 28.8
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "category": "local-delights",
+      "name": "Nasi Lemak Curry Chicken",
+      "zh": "咖喱鸡椰浆饭",
+      "prices": [
+        {
+          "amount": 18.9
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "category": "local-delights",
+      "name": "Nasi Lemak Sambal Sotong",
+      "zh": "叁巴鱿鱼椰浆饭",
+      "prices": [
+        {
+          "amount": 19.8
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "category": "local-delights",
+      "name": "Nasi Lemak Sambal Prawn",
+      "zh": "叁巴虾椰浆饭",
+      "prices": [
+        {
+          "amount": 19.8
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "category": "local-delights",
+      "name": "Nasi Lemak Ayam Berempah",
+      "zh": "娘惹香料炸鸡椰浆饭",
+      "prices": [
+        {
+          "amount": 18.9
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "category": "local-delights",
+      "name": "Chicken Berempah",
+      "zh": "娘惹香料炸鸡",
+      "prices": [
+        {
+          "amount": 12.8
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "category": "local-delights",
+      "name": "Nasi Lemak Sambal (Biasa)",
+      "zh": "叁巴椰浆饭",
+      "prices": [
+        {
+          "amount": 6.5
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "category": "local-delights",
+      "name": "Coconut Rice",
+      "zh": "椰浆饭",
+      "prices": [
+        {
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "category": "local-delights",
+      "name": "Egg Sunny Side Up",
+      "zh": "荷包蛋",
+      "prices": [
+        {
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "category": "local-delights",
+      "name": "Mee Siam",
+      "zh": "娘惹米暹",
+      "prices": [
+        {
+          "amount": 9.8
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "category": "local-delights",
+      "name": "Char Kuay Teow (Seafood)",
+      "zh": "海鲜炒粿条",
+      "prices": [
+        {
+          "amount": 18.8
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "category": "local-delights",
+      "name": "Mee Siam Curry Chicken",
+      "zh": "咖喱鸡娘惹米暹",
+      "prices": [
+        {
+          "amount": 17.8
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "category": "local-delights",
+      "name": "Mee Siam Chicken Berempah",
+      "zh": "娘惹香料炸鸡米暹",
+      "prices": [
+        {
+          "amount": 17.8
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "category": "local-delights",
+      "name": "Nyonya Fried Rice",
+      "zh": "娘惹炒饭",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "category": "local-delights",
+      "name": "BB Mee Goreng",
+      "zh": "BB炒面",
+      "prices": [
+        {
+          "amount": 17.8
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "category": "local-delights",
+      "name": "Nyonya Fried Rice with Chicken Chop",
+      "zh": "鸡扒娘惹炒饭",
+      "prices": [
+        {
+          "amount": 23.8
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "category": "local-delights",
+      "name": "Nyonya Laksa",
+      "zh": "娘惹叻沙",
+      "prices": [
+        {
+          "amount": 18.8
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "category": "local-delights",
+      "name": "Nasi Lemak Goreng with Chicken Chop",
+      "zh": "鸡扒香炒椰浆饭",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "category": "local-delights",
+      "name": "Nasi Goreng Kampung",
+      "zh": "家乡炒饭",
+      "prices": [
+        {
+          "amount": 23.8
+        }
+      ]
+    },
+    {
+      "id": "E01",
+      "category": "sets",
+      "name": "Pongteh Chicken Set",
+      "zh": "娘惹豆酱马铃薯焖鸡套餐",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "category": "sets",
+      "name": "Nyonya Butter Milk Chicken Set",
+      "zh": "娘惹奶油鸡套餐",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "category": "sets",
+      "name": "Curry Chicken Set",
+      "zh": "马铃薯咖喱鸡套餐",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "category": "sets",
+      "name": "Nyonya Braised Beef Set",
+      "zh": "娘惹香料红烧牛肉套餐",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "category": "sets",
+      "name": "Scallion Ginger Fish Set",
+      "zh": "姜葱鱼片套餐",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "E06",
+      "category": "sets",
+      "name": "Assam Fish Fillet Set",
+      "zh": "亚叁酸辣鱼片套餐",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "E07",
+      "category": "sets",
+      "name": "Sambal Prawn Set",
+      "zh": "叁巴虾套餐",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "E08",
+      "category": "sets",
+      "name": "Sambal Sotong Set",
+      "zh": "叁巴鱿鱼套餐",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "C01",
+      "category": "soups",
+      "name": "Soup of the Day",
+      "zh": "每日精选汤",
+      "prices": [
+        {
+          "amount": 18.8
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "category": "soups",
+      "name": "Itik Tim Soup",
+      "zh": "娘惹咸菜鸭汤",
+      "prices": [
+        {
+          "amount": 33.8
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "category": "soups",
+      "name": "Chicken Salted Vegetables & Tofu Soup",
+      "zh": "咸菜鸡汤",
+      "prices": [
+        {
+          "amount": 29
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "category": "soups",
+      "name": "Tom Yum Soup",
+      "zh": "冬阴功汤",
+      "prices": [
+        {
+          "amount": 33.8
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "category": "chicken",
+      "name": "BB Satay",
+      "zh": "BB沙爹",
+      "prices": [
+        {
+          "amount": 22.8
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "category": "chicken",
+      "name": "Nyonya Pandan Chicken",
+      "zh": "娘惹班兰鸡",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "category": "chicken",
+      "name": "BB Sauce Chicken",
+      "zh": "BB酱煎炸鸡",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "category": "chicken",
+      "name": "Rendang Chicken",
+      "zh": "仁当鸡",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "category": "chicken",
+      "name": "Curry Chicken",
+      "zh": "马铃薯咖喱鸡",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "category": "chicken",
+      "name": "Pongteh Chicken",
+      "zh": "娘惹豆酱马铃薯焖鸡",
+      "prices": [
+        {
+          "amount": 32
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "category": "chicken",
+      "name": "Kapitan Curry Chicken",
+      "zh": "甲必丹咖喱鸡",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "category": "chicken",
+      "name": "Ayam Sioh",
+      "zh": "娘惹香料焖鸡",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "G01",
+      "category": "beef",
+      "name": "Wagyu Rendang",
+      "zh": "仁当和牛",
+      "prices": [
+        {
+          "amount": 56
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "category": "beef",
+      "name": "Tamarind Black Pepper Beef",
+      "zh": "亚叁黑胡椒牛肉",
+      "prices": [
+        {
+          "amount": 36
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "category": "beef",
+      "name": "Nyonya Braised Beef",
+      "zh": "娘惹香料红烧牛肉",
+      "prices": [
+        {
+          "amount": 36
+        }
+      ]
+    },
+    {
+      "id": "H01",
+      "category": "fish",
+      "name": "Ma Yao (Deep-fried Only)",
+      "zh": "马友鱼（仅限煎炸）",
+      "prices": [
+        {
+          "amount": 72
+        }
+      ]
+    },
+    {
+      "id": "H02",
+      "category": "fish",
+      "name": "Grouper",
+      "zh": "石斑鱼",
+      "prices": [
+        {
+          "amount": 85
+        }
+      ]
+    },
+    {
+      "id": "H03",
+      "category": "fish",
+      "name": "Golden Snapper",
+      "zh": "红鲷鱼",
+      "prices": [
+        {
+          "amount": 85
+        }
+      ]
+    },
+    {
+      "id": "H04",
+      "category": "fish",
+      "name": "Grouper Fillet",
+      "zh": "石斑鱼片",
+      "prices": [
+        {
+          "amount": 88
+        }
+      ]
+    },
+    {
+      "id": "H05",
+      "category": "fish",
+      "name": "Golden Snapper Fillet",
+      "zh": "红鲷鱼片",
+      "prices": [
+        {
+          "amount": 88
+        }
+      ]
+    },
+    {
+      "id": "H06",
+      "category": "fish",
+      "name": "Nyonya Curry Fish Head",
+      "zh": "娘惹咖喱鱼头",
+      "prices": [
+        {
+          "amount": 68
+        }
+      ]
+    },
+    {
+      "id": "H07",
+      "category": "fish",
+      "name": "Assam Perut Ikan",
+      "zh": "亚叁酸辣鱼肚",
+      "prices": [
+        {
+          "amount": 29
+        }
+      ]
+    },
+    {
+      "id": "H08",
+      "category": "fish",
+      "name": "Asam Pedas Sting Ray",
+      "zh": "亚叁酸辣魔鬼鱼",
+      "prices": [
+        {
+          "amount": 79.8
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "category": "fish",
+      "name": "Sting Ray Sambal Portuguese",
+      "zh": "葡式叁巴魔鬼鱼",
+      "prices": [
+        {
+          "amount": 78
+        }
+      ]
+    },
+    {
+      "id": "I01",
+      "category": "prawns",
+      "name": "Lemak Nanas Prawn",
+      "zh": "黄梨咖喱虾",
+      "prices": [
+        {
+          "amount": 43
+        }
+      ]
+    },
+    {
+      "id": "I02",
+      "category": "prawns",
+      "name": "Sambal Petai Prawn",
+      "zh": "叁巴臭豆虾",
+      "prices": [
+        {
+          "amount": 43
+        }
+      ]
+    },
+    {
+      "id": "I03",
+      "category": "prawns",
+      "name": "Assam Fried Prawn",
+      "zh": "亚叁煎虾",
+      "prices": [
+        {
+          "amount": 48
+        }
+      ]
+    },
+    {
+      "id": "I04",
+      "category": "prawns",
+      "name": "Lemak Chili Api Prawn",
+      "zh": "小辣椒椰奶虾",
+      "prices": [
+        {
+          "amount": 43
+        }
+      ]
+    },
+    {
+      "id": "I05",
+      "category": "prawns",
+      "name": "Nyonya Curry River Prawn with Meehoon",
+      "zh": "娘惹咖喱生虾米粉",
+      "prices": [
+        {
+          "amount": 65
+        }
+      ]
+    },
+    {
+      "id": "J01",
+      "category": "squid",
+      "name": "Honey Sotong",
+      "zh": "蜜糖鱿鱼",
+      "prices": [
+        {
+          "amount": 32
+        }
+      ]
+    },
+    {
+      "id": "J02",
+      "category": "squid",
+      "name": "Sambal Petai Sotong",
+      "zh": "叁巴臭豆鱿鱼",
+      "prices": [
+        {
+          "amount": 32
+        }
+      ]
+    },
+    {
+      "id": "J03",
+      "category": "squid",
+      "name": "Sambal Sotong",
+      "zh": "叁巴鱿鱼",
+      "prices": [
+        {
+          "amount": 30
+        }
+      ]
+    },
+    {
+      "id": "J04",
+      "category": "squid",
+      "name": "Sotong Bakar Sambal Portuguese",
+      "zh": "葡式叁巴烤鱿鱼",
+      "prices": [
+        {
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "K01",
+      "category": "vegetables",
+      "name": "Joo Hoo Char",
+      "zh": "鱿鱼丝炒沙葛",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "K02",
+      "category": "vegetables",
+      "name": "Sambal Petai",
+      "zh": "叁巴臭豆",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "K03",
+      "category": "vegetables",
+      "name": "BB Crispy Brinjal",
+      "zh": "BB酥炸茄子",
+      "prices": [
+        {
+          "amount": 25.8
+        }
+      ]
+    },
+    {
+      "id": "K04",
+      "category": "vegetables",
+      "name": "Kangkung Garlic",
+      "zh": "蒜炒蕹菜",
+      "prices": [
+        {
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "id": "K05",
+      "category": "vegetables",
+      "name": "Kangkung Belacan",
+      "zh": "马来风光",
+      "prices": [
+        {
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "id": "K06",
+      "category": "vegetables",
+      "name": "Kailan Salted Fish",
+      "zh": "咸鱼芥兰",
+      "prices": [
+        {
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "id": "K07",
+      "category": "vegetables",
+      "name": "Kerabu Ladies Finger",
+      "zh": "凉拌秋葵",
+      "prices": [
+        {
+          "amount": 19
+        }
+      ]
+    },
+    {
+      "id": "K08",
+      "category": "vegetables",
+      "name": "Stir Fried Kailan",
+      "zh": "清炒芥兰",
+      "prices": [
+        {
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "K09",
+      "category": "vegetables",
+      "name": "French Bean Sambal Belacan",
+      "zh": "叁巴四季豆",
+      "prices": [
+        {
+          "amount": 24.8
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "category": "vegetables",
+      "name": "Mixed Vegie with Sambal Belacan",
+      "zh": "叁巴杂菜",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "K11",
+      "category": "vegetables",
+      "name": "Scrambled Egg Bitter Gourd",
+      "zh": "苦瓜炒蛋",
+      "prices": [
+        {
+          "amount": 24.8
+        }
+      ]
+    },
+    {
+      "id": "K12",
+      "category": "vegetables",
+      "name": "Claypot Curry Vegetables",
+      "zh": "砂煲咖喱杂菜",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "K13",
+      "category": "vegetables",
+      "name": "Stir Fried Cabbage with Dried Shrimp",
+      "zh": "虾米炒包菜",
+      "prices": [
+        {
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "id": "K14",
+      "category": "vegetables",
+      "name": "Paku Pakis Garlic",
+      "zh": "蒜炒巴菇菜",
+      "prices": [
+        {
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "K15",
+      "category": "vegetables",
+      "name": "Paku Pakis Belacan",
+      "zh": "叁巴巴菇菜",
+      "prices": [
+        {
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "K16",
+      "category": "vegetables",
+      "name": "Paku Pakis Kerabu",
+      "zh": "凉拌巴菇菜",
+      "prices": [
+        {
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "K17",
+      "category": "vegetables",
+      "name": "Paku Pakis Gulai Lemak",
+      "zh": "椰奶巴菇菜",
+      "prices": [
+        {
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "L01",
+      "category": "tofu-eggs",
+      "name": "BB Tofu",
+      "zh": "BB豆腐",
+      "prices": [
+        {
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "category": "tofu-eggs",
+      "name": "Fried Crispy Tofu",
+      "zh": "酥炸豆腐",
+      "prices": [
+        {
+          "amount": 23
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "category": "tofu-eggs",
+      "name": "Choi Po Tofu",
+      "zh": "菜脯豆腐",
+      "prices": [
+        {
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "category": "tofu-eggs",
+      "name": "Egg Foo Yong",
+      "zh": "芙蓉蛋",
+      "prices": [
+        {
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "category": "tofu-eggs",
+      "name": "Cincalok Omelette",
+      "zh": "虾酱煎蛋",
+      "prices": [
+        {
+          "amount": 23.8
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "category": "tofu-eggs",
+      "name": "Egg Belanda",
+      "zh": "荷兰蛋",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "category": "tofu-eggs",
+      "name": "Bibi Egg",
+      "zh": "Bibi蛋",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "R01",
+      "category": "tofu-eggs",
+      "name": "White Rice",
+      "zh": "白饭",
+      "prices": [
+        {
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "B01",
+      "category": "local-bites-dessert",
+      "name": "Kaya Toast",
+      "zh": "咖椰烤面包",
+      "prices": [
+        {
+          "amount": 5.5
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "category": "local-bites-dessert",
+      "name": "Kaya Steam",
+      "zh": "咖椰蒸面包",
+      "prices": [
+        {
+          "amount": 5.5
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "category": "local-bites-dessert",
+      "name": "Curry Toast",
+      "zh": "咖喱烤面包",
+      "prices": [
+        {
+          "amount": 13.9
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "category": "local-bites-dessert",
+      "name": "Half Boiled Egg",
+      "zh": "半熟蛋",
+      "prices": [
+        {
+          "amount": 4.9
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "category": "local-bites-dessert",
+      "name": "Cendol Shaved Ice",
+      "zh": "煎蕊刨冰",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "category": "local-bites-dessert",
+      "name": "Ice Kacang ABC",
+      "zh": "杂豆冰",
+      "prices": [
+        {
+          "amount": 11
+        }
+      ]
+    },
+    {
+      "id": "P01",
+      "category": "drinks",
+      "name": "Kopi",
+      "zh": "咖啡",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "category": "drinks",
+      "name": "Cham",
+      "zh": "鸳鸯",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "category": "drinks",
+      "name": "Teh",
+      "zh": "奶茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "category": "drinks",
+      "name": "Kopi C",
+      "zh": "淡奶咖啡",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "category": "drinks",
+      "name": "Cham C",
+      "zh": "淡奶鸳鸯",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "category": "drinks",
+      "name": "Teh C",
+      "zh": "淡奶茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "category": "drinks",
+      "name": "Kopi O",
+      "zh": "黑咖啡",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5
+        },
+        {
+          "label": "Cold",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "category": "drinks",
+      "name": "Teh O",
+      "zh": "红茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5
+        },
+        {
+          "label": "Cold",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "P09",
+      "category": "drinks",
+      "name": "Milo",
+      "zh": "美禄",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 6.9
+        },
+        {
+          "label": "Cold",
+          "amount": 7.9
+        }
+      ]
+    },
+    {
+      "id": "P10",
+      "category": "drinks",
+      "name": "Mineral Water",
+      "zh": "矿泉水",
+      "prices": [
+        {
+          "amount": 3.2
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "category": "drinks",
+      "name": "Chinese Tea",
+      "zh": "中国茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 3
+        },
+        {
+          "label": "Cold",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "P12",
+      "category": "drinks",
+      "name": "Apple Juice",
+      "zh": "苹果汁",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P13",
+      "category": "drinks",
+      "name": "Orange Juice",
+      "zh": "橙汁",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P14",
+      "category": "drinks",
+      "name": "Kasturi Assamboi",
+      "zh": "桔子酸梅",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P15",
+      "category": "drinks",
+      "name": "Watermelon Juice",
+      "zh": "西瓜汁",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P16",
+      "category": "drinks",
+      "name": "Carrot Juice",
+      "zh": "红萝卜汁",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P17",
+      "category": "drinks",
+      "name": "Carrot Milk",
+      "zh": "红萝卜奶",
+      "prices": [
+        {
+          "amount": 12.5
+        }
+      ]
+    },
+    {
+      "id": "P18",
+      "category": "drinks",
+      "name": "Soya",
+      "zh": "豆奶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 7
+        },
+        {
+          "label": "Cold",
+          "amount": 6.5
+        }
+      ]
+    },
+    {
+      "id": "P19",
+      "category": "drinks",
+      "name": "Grass Jelly Chinchow",
+      "zh": "凉粉",
+      "prices": [
+        {
+          "amount": 5.5
+        }
+      ]
+    },
+    {
+      "id": "P20",
+      "category": "drinks",
+      "name": "Soya Grass Jelly",
+      "zh": "豆奶凉粉",
+      "prices": [
+        {
+          "amount": 7.5
+        }
+      ]
+    },
+    {
+      "id": "P21",
+      "category": "drinks",
+      "name": "Sirap Bandung",
+      "zh": "玫瑰奶",
+      "prices": [
+        {
+          "amount": 7.5
+        }
+      ]
+    },
+    {
+      "id": "P22",
+      "category": "drinks",
+      "name": "Bandung Grass Jelly",
+      "zh": "玫瑰奶凉粉",
+      "prices": [
+        {
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "P23",
+      "category": "drinks",
+      "name": "Lemon Serai Pea Tea",
+      "zh": "柠檬香茅蝶豆花茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 7
+        },
+        {
+          "label": "Cold",
+          "amount": 6.5
+        }
+      ]
+    },
+    {
+      "id": "P24",
+      "category": "drinks",
+      "name": "Fresh Coconut",
+      "zh": "新鲜椰子",
+      "prices": [
+        {
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks",
+      "category": "drinks",
+      "name": "100Plus / Coca-Cola / Coke Zero",
+      "zh": "汽水",
+      "prices": [
+        {
+          "amount": 4.8
+        }
+      ]
+    },
+    {
+      "id": "P25",
+      "category": "drinks",
+      "name": "Red Bean Ice Blended",
+      "zh": "红豆冰沙",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P26",
+      "category": "drinks",
+      "name": "Ice Cendol Cup",
+      "zh": "煎蕊杯",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P27",
+      "category": "drinks",
+      "name": "Fizzy Honey Lemon",
+      "zh": "蜂蜜柠檬气泡饮",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "P28",
+      "category": "drinks",
+      "name": "3 Layer Tea",
+      "zh": "三色奶茶",
+      "prices": [
+        {
+          "amount": 12.5
+        }
+      ]
+    },
+    {
+      "id": "P29",
+      "category": "drinks",
+      "name": "Pandan Cooler with Basil Seed",
+      "zh": "班兰罗勒籽饮",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    }
+  ],
+  "ss2": [
+    {
+      "id": "001",
+      "category": "appetizers",
+      "name": "Otak-Otak",
+      "zh": "娘惹乌达",
+      "prices": [
+        {
+          "amount": 13
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "category": "appetizers",
+      "name": "Pie Tee",
+      "zh": "娘惹小金杯",
+      "prices": [
+        {
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "category": "nasi-lemak",
+      "name": "Nasi Lemak Rendang Chicken",
+      "zh": "仁当鸡椰浆饭",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "category": "nasi-lemak",
+      "name": "Nasi Lemak Rendang A5 Wagyu",
+      "zh": "仁当A5和牛椰浆饭",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "category": "nasi-lemak",
+      "name": "Nasi Lemak Curry Chicken",
+      "zh": "咖喱鸡椰浆饭",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "category": "nasi-lemak",
+      "name": "Nasi Lemak Sambal Sotong",
+      "zh": "叁巴鱿鱼椰浆饭",
+      "prices": [
+        {
+          "amount": 14.8
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "category": "nasi-lemak",
+      "name": "Nasi Lemak Sambal Prawn",
+      "zh": "叁巴虾椰浆饭",
+      "prices": [
+        {
+          "amount": 14.8
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "category": "nasi-lemak",
+      "name": "Nasi Lemak Ayam Berempah",
+      "zh": "娘惹香料炸鸡椰浆饭",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "category": "nasi-lemak",
+      "name": "Curry Chicken",
+      "zh": "咖喱鸡",
+      "prices": [
+        {
+          "amount": 9.8
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "category": "nasi-lemak",
+      "name": "Rendang Chicken",
+      "zh": "仁当鸡",
+      "prices": [
+        {
+          "amount": 9.8
+        }
+      ]
+    },
+    {
+      "id": "011",
+      "category": "nasi-lemak",
+      "name": "Sambal Sotong",
+      "zh": "叁巴鱿鱼",
+      "prices": [
+        {
+          "amount": 11
+        }
+      ]
+    },
+    {
+      "id": "012",
+      "category": "nasi-lemak",
+      "name": "Sambal Prawn",
+      "zh": "叁巴虾",
+      "prices": [
+        {
+          "amount": 11
+        }
+      ]
+    },
+    {
+      "id": "013",
+      "category": "nasi-lemak",
+      "name": "Chicken Berempah",
+      "zh": "娘惹香料炸鸡",
+      "prices": [
+        {
+          "amount": 10.8
+        }
+      ]
+    },
+    {
+      "id": "014",
+      "category": "nasi-lemak",
+      "name": "Sambal Kerang Siham",
+      "zh": "叁巴血蛤",
+      "prices": [
+        {
+          "amount": 7
+        }
+      ]
+    },
+    {
+      "id": "015",
+      "category": "nasi-lemak",
+      "name": "Nasi Lemak Sambal (Biasa)",
+      "zh": "叁巴椰浆饭",
+      "prices": [
+        {
+          "amount": 6.5
+        }
+      ]
+    },
+    {
+      "id": "016",
+      "category": "nasi-lemak",
+      "name": "Rendang A5 Wagyu",
+      "zh": "仁当A5和牛",
+      "prices": [
+        {
+          "amount": 22.5
+        }
+      ]
+    },
+    {
+      "id": "017",
+      "category": "nasi-lemak",
+      "name": "Coconut Rice",
+      "zh": "椰浆饭",
+      "prices": [
+        {
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "018",
+      "category": "nasi-lemak",
+      "name": "Egg Sunny Side Up",
+      "zh": "荷包蛋",
+      "prices": [
+        {
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "019",
+      "category": "noodles-rice",
+      "name": "Mee Siam",
+      "zh": "娘惹米暹",
+      "prices": [
+        {
+          "amount": 8.8
+        }
+      ]
+    },
+    {
+      "id": "020",
+      "category": "noodles-rice",
+      "name": "Char Kuay Teow (Seafood)",
+      "zh": "海鲜炒粿条",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "021",
+      "category": "noodles-rice",
+      "name": "Mee Siam Curry Chicken",
+      "zh": "咖喱鸡娘惹米暹",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "022",
+      "category": "noodles-rice",
+      "name": "Mee Siam Chicken Berempah",
+      "zh": "娘惹香料炸鸡米暹",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "023",
+      "category": "noodles-rice",
+      "name": "Nyonya Laksa",
+      "zh": "娘惹叻沙",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "024",
+      "category": "breakfast",
+      "name": "Kaya Butter Toast Bread",
+      "zh": "咖椰牛油烤面包",
+      "prices": [
+        {
+          "amount": 3.8
+        }
+      ]
+    },
+    {
+      "id": "025",
+      "category": "breakfast",
+      "name": "Kaya Butter Steam Bread",
+      "zh": "咖椰牛油蒸面包",
+      "prices": [
+        {
+          "amount": 3.8
+        }
+      ]
+    },
+    {
+      "id": "026",
+      "category": "breakfast",
+      "name": "Half Boiled Kampung Egg (2 Eggs)",
+      "zh": "半熟甘榜蛋（两粒）",
+      "prices": [
+        {
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "027",
+      "category": "soups",
+      "name": "Chicken Tim Soup",
+      "zh": "咸菜鸡汤",
+      "prices": [
+        {
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "028",
+      "category": "soups",
+      "name": "Tom Yum Soup",
+      "zh": "冬阴功汤",
+      "prices": [
+        {
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "029",
+      "category": "chicken",
+      "name": "Rendang Chicken",
+      "zh": "仁当鸡",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "030",
+      "category": "chicken",
+      "name": "Nyonya Pandan Chicken",
+      "zh": "娘惹班兰鸡",
+      "prices": [
+        {
+          "amount": 26
+        }
+      ]
+    },
+    {
+      "id": "031",
+      "category": "chicken",
+      "name": "Curry Chicken",
+      "zh": "咖喱鸡",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "032",
+      "category": "chicken",
+      "name": "Marmite Chicken Wings",
+      "zh": "妈蜜鸡翅",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "033",
+      "category": "chicken",
+      "name": "Pongteh Chicken",
+      "zh": "娘惹豆酱马铃薯焖鸡",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "034",
+      "category": "chicken",
+      "name": "BB Sauce Chicken",
+      "zh": "BB酱煎炸鸡",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "035",
+      "category": "fish",
+      "name": "Chili Garam Fish",
+      "zh": "辣椒盐香鱼",
+      "prices": [
+        {
+          "label": "Sia-Kap",
+          "amount": 55
+        },
+        {
+          "label": "Ma-Yao",
+          "amount": 65
+        }
+      ]
+    },
+    {
+      "id": "036",
+      "category": "fish",
+      "name": "Mango Fish",
+      "zh": "芒果鱼",
+      "prices": [
+        {
+          "label": "Sia-Kap",
+          "amount": 55
+        },
+        {
+          "label": "Ma-Yao",
+          "amount": 65
+        }
+      ]
+    },
+    {
+      "id": "037",
+      "category": "fish",
+      "name": "Curry Fish Head",
+      "zh": "咖喱鱼头",
+      "prices": [
+        {
+          "amount": 45
+        }
+      ]
+    },
+    {
+      "id": "038",
+      "category": "fish",
+      "name": "Nyonya Assam Fish",
+      "zh": "娘惹亚叁鱼",
+      "prices": [
+        {
+          "label": "Sia-Kap",
+          "amount": 55
+        },
+        {
+          "label": "Ma-Yao",
+          "amount": 65
+        }
+      ]
+    },
+    {
+      "id": "039",
+      "category": "prawns",
+      "name": "Lemak Nanas Prawn",
+      "zh": "黄梨咖喱虾",
+      "prices": [
+        {
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "040",
+      "category": "prawns",
+      "name": "Sambal Petai Prawn",
+      "zh": "叁巴臭豆虾",
+      "prices": [
+        {
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "041",
+      "category": "prawns",
+      "name": "Egg Floss Butter Prawn",
+      "zh": "奶油虾",
+      "prices": [
+        {
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "042",
+      "category": "prawns",
+      "name": "Assam Fried Prawn",
+      "zh": "亚叁煎虾",
+      "prices": [
+        {
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "043",
+      "category": "squid",
+      "name": "Sambal Petai Sotong",
+      "zh": "叁巴臭豆鱿鱼",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "044",
+      "category": "squid",
+      "name": "Deep Fried Sotong",
+      "zh": "酥炸鱿鱼",
+      "prices": [
+        {
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "045",
+      "category": "squid",
+      "name": "Honey Sotong",
+      "zh": "蜜糖鱿鱼",
+      "prices": [
+        {
+          "amount": 26
+        }
+      ]
+    },
+    {
+      "id": "046",
+      "category": "vegetables",
+      "name": "BB Crispy Brinjal",
+      "zh": "BB酥炸茄子",
+      "prices": [
+        {
+          "amount": 23
+        }
+      ]
+    },
+    {
+      "id": "047",
+      "category": "vegetables",
+      "name": "Sambal Petai",
+      "zh": "叁巴臭豆",
+      "prices": [
+        {
+          "amount": 21
+        }
+      ]
+    },
+    {
+      "id": "048",
+      "category": "vegetables",
+      "name": "Nyonya Chap Chye",
+      "zh": "娘惹杂菜",
+      "prices": [
+        {
+          "amount": 21
+        }
+      ]
+    },
+    {
+      "id": "049",
+      "category": "vegetables",
+      "name": "Joo Hoo Char",
+      "zh": "鱿鱼丝炒沙葛",
+      "prices": [
+        {
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "050",
+      "category": "vegetables",
+      "name": "Kerabu Mango",
+      "zh": "凉拌芒果沙拉",
+      "prices": [
+        {
+          "amount": 17
+        }
+      ]
+    },
+    {
+      "id": "051",
+      "category": "vegetables",
+      "name": "Kangkung Garlic",
+      "zh": "蒜炒蕹菜",
+      "prices": [
+        {
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "052",
+      "category": "vegetables",
+      "name": "Kangkung Belacan",
+      "zh": "马来风光",
+      "prices": [
+        {
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "053",
+      "category": "vegetables",
+      "name": "Paku Pakis Garlic",
+      "zh": "蒜炒巴菇菜",
+      "prices": [
+        {
+          "amount": 23
+        }
+      ]
+    },
+    {
+      "id": "054",
+      "category": "vegetables",
+      "name": "Paku Pakis Belacan",
+      "zh": "叁巴巴菇菜",
+      "prices": [
+        {
+          "amount": 23
+        }
+      ]
+    },
+    {
+      "id": "055",
+      "category": "vegetables",
+      "name": "Paku Pakis Kerabu",
+      "zh": "凉拌巴菇菜",
+      "prices": [
+        {
+          "amount": 23
+        }
+      ]
+    },
+    {
+      "id": "056",
+      "category": "vegetables",
+      "name": "Kailan Salted Fish",
+      "zh": "咸鱼芥兰",
+      "prices": [
+        {
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "057",
+      "category": "vegetables",
+      "name": "Kerabu Ladies Finger",
+      "zh": "凉拌秋葵",
+      "prices": [
+        {
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "058",
+      "category": "tofu-eggs",
+      "name": "BB Tofu",
+      "zh": "BB豆腐",
+      "prices": [
+        {
+          "amount": 17
+        }
+      ]
+    },
+    {
+      "id": "059",
+      "category": "tofu-eggs",
+      "name": "Fried Crispy Tofu",
+      "zh": "酥炸豆腐",
+      "prices": [
+        {
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "060",
+      "category": "tofu-eggs",
+      "name": "Choi Po Tofu",
+      "zh": "菜脯豆腐",
+      "prices": [
+        {
+          "amount": 17
+        }
+      ]
+    },
+    {
+      "id": "061",
+      "category": "tofu-eggs",
+      "name": "Egg Foo Yong",
+      "zh": "芙蓉蛋",
+      "prices": [
+        {
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "062",
+      "category": "specialty",
+      "name": "A5 Wagyu Rendang",
+      "zh": "仁当A5和牛",
+      "prices": [
+        {
+          "amount": 56
+        }
+      ]
+    },
+    {
+      "id": "063",
+      "category": "specialty",
+      "name": "Assam Perut Ikan",
+      "zh": "亚叁酸辣鱼肚",
+      "prices": [
+        {
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "064",
+      "category": "desserts",
+      "name": "Ice Kacang ABC",
+      "zh": "杂豆冰",
+      "prices": [
+        {
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "065",
+      "category": "desserts",
+      "name": "Cendol",
+      "zh": "煎蕊",
+      "prices": [
+        {
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "W01",
+      "category": "drinks",
+      "name": "Kopi",
+      "zh": "咖啡",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 4
+        },
+        {
+          "label": "Cold",
+          "amount": 4.9
+        }
+      ]
+    },
+    {
+      "id": "W02",
+      "category": "drinks",
+      "name": "Cham",
+      "zh": "鸳鸯",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 4
+        },
+        {
+          "label": "Cold",
+          "amount": 4.9
+        }
+      ]
+    },
+    {
+      "id": "W03",
+      "category": "drinks",
+      "name": "Teh",
+      "zh": "奶茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 4
+        },
+        {
+          "label": "Cold",
+          "amount": 4.9
+        }
+      ]
+    },
+    {
+      "id": "W04",
+      "category": "drinks",
+      "name": "Kopi-C",
+      "zh": "淡奶咖啡",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 4
+        },
+        {
+          "label": "Cold",
+          "amount": 4.9
+        }
+      ]
+    },
+    {
+      "id": "W05",
+      "category": "drinks",
+      "name": "Cham-C",
+      "zh": "淡奶鸳鸯",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 4
+        },
+        {
+          "label": "Cold",
+          "amount": 4.9
+        }
+      ]
+    },
+    {
+      "id": "W06",
+      "category": "drinks",
+      "name": "Teh-C",
+      "zh": "淡奶茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 4
+        },
+        {
+          "label": "Cold",
+          "amount": 4.9
+        }
+      ]
+    },
+    {
+      "id": "W07",
+      "category": "drinks",
+      "name": "Kopi-O",
+      "zh": "黑咖啡",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 4
+        },
+        {
+          "label": "Cold",
+          "amount": 4.9
+        }
+      ]
+    },
+    {
+      "id": "W08",
+      "category": "drinks",
+      "name": "Teh-O",
+      "zh": "红茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 4
+        },
+        {
+          "label": "Cold",
+          "amount": 4.9
+        }
+      ]
+    },
+    {
+      "id": "W09",
+      "category": "drinks",
+      "name": "Milo",
+      "zh": "美禄",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 4
+        },
+        {
+          "label": "Cold",
+          "amount": 4.9
+        }
+      ]
+    },
+    {
+      "id": "W10",
+      "category": "drinks",
+      "name": "Chinese Tea (Free Refills)",
+      "zh": "中国茶（可续杯）",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 1
+        },
+        {
+          "label": "Cold",
+          "amount": 1.5
+        }
+      ]
+    },
+    {
+      "id": "W11",
+      "category": "drinks",
+      "name": "Drinking Water (Free Refills)",
+      "zh": "饮用水（可续杯）",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 0.5
+        },
+        {
+          "label": "Cold",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "id": "W12",
+      "category": "drinks",
+      "name": "Apple Juice",
+      "zh": "苹果汁",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "W13",
+      "category": "drinks",
+      "name": "Orange Juice",
+      "zh": "橙汁",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "W14",
+      "category": "drinks",
+      "name": "Watermelon Juice",
+      "zh": "西瓜汁",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "W15",
+      "category": "drinks",
+      "name": "Carrot Milk",
+      "zh": "红萝卜奶",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "W16",
+      "category": "drinks",
+      "name": "Carrot Juice",
+      "zh": "红萝卜汁",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "W17",
+      "category": "drinks",
+      "name": "Kasturi Assamboi",
+      "zh": "桔子酸梅",
+      "prices": [
+        {
+          "amount": 7
+        }
+      ]
+    },
+    {
+      "id": "W18",
+      "category": "drinks",
+      "name": "Soyabean",
+      "zh": "豆奶",
+      "prices": [
+        {
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": "W19",
+      "category": "drinks",
+      "name": "Grass Jelly Chin Chow",
+      "zh": "凉粉",
+      "prices": [
+        {
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": "W20",
+      "category": "drinks",
+      "name": "Soya Grass Jelly",
+      "zh": "豆奶凉粉",
+      "prices": [
+        {
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "W21",
+      "category": "drinks",
+      "name": "Lemon Serai Pea Tea",
+      "zh": "柠檬香茅蝶豆花茶",
+      "prices": [
+        {
+          "amount": 4.5
+        }
+      ]
+    },
+    {
+      "id": "W22",
+      "category": "drinks",
+      "name": "Fresh Coconut",
+      "zh": "新鲜椰子",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "W23",
+      "category": "drinks",
+      "name": "Sirap Bandung",
+      "zh": "玫瑰奶",
+      "prices": [
+        {
+          "amount": 5
+        }
+      ]
+    },
+    {
+      "id": "W24",
+      "category": "drinks",
+      "name": "Bandung Grass Jelly",
+      "zh": "玫瑰奶凉粉",
+      "prices": [
+        {
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "W25",
+      "category": "drinks",
+      "name": "100Plus",
+      "zh": "",
+      "prices": [
+        {
+          "amount": 4.5
+        }
+      ]
+    },
+    {
+      "id": "W26",
+      "category": "drinks",
+      "name": "Coca-Cola",
+      "zh": "",
+      "prices": [
+        {
+          "amount": 4.5
+        }
+      ]
+    },
+    {
+      "id": "W27",
+      "category": "drinks",
+      "name": "Coke Zero",
+      "zh": "",
+      "prices": [
+        {
+          "amount": 4.5
+        }
+      ]
+    },
+    {
+      "id": "W28",
+      "category": "drinks",
+      "name": "Sprite",
+      "zh": "",
+      "prices": [
+        {
+          "amount": 4.5
+        }
+      ]
+    },
+    {
+      "id": "W29",
+      "category": "drinks",
+      "name": "Pepsi",
+      "zh": "",
+      "prices": [
+        {
+          "amount": 4.5
+        }
+      ]
+    }
+  ],
+  "international": [
+    {
+      "id": "A01",
+      "category": "appetizers",
+      "name": "Otak-Otak",
+      "zh": "娘惹乌达",
+      "prices": [
+        {
+          "amount": 18.8
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "category": "appetizers",
+      "name": "Pie Tee",
+      "zh": "娘惹小金杯",
+      "prices": [
+        {
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "category": "appetizers",
+      "name": "Pulut Kuning with Curry Chicken",
+      "zh": "黄姜糯米饭配咖喱鸡",
+      "prices": [
+        {
+          "amount": 13.8
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "category": "appetizers",
+      "name": "Acar Awak",
+      "zh": "娘惹亚喳",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "category": "appetizers",
+      "name": "Chicken Lohbak",
+      "zh": "五香鸡肉卷",
+      "prices": [
+        {
+          "amount": 18.9
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "category": "appetizers",
+      "name": "Kerabu Mango",
+      "zh": "娘惹凉拌芒果沙拉",
+      "prices": [
+        {
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "id": "D01",
+      "category": "local-delights",
+      "name": "Nasi Lemak Rendang Chicken",
+      "zh": "仁当鸡椰浆饭",
+      "prices": [
+        {
+          "amount": 18.9
+        }
+      ]
+    },
+    {
+      "id": "D02",
+      "category": "local-delights",
+      "name": "Nasi Lemak Rendang Wagyu",
+      "zh": "仁当和牛椰浆饭",
+      "prices": [
+        {
+          "amount": 28.8
+        }
+      ]
+    },
+    {
+      "id": "D03",
+      "category": "local-delights",
+      "name": "Nasi Lemak Curry Chicken",
+      "zh": "咖喱鸡椰浆饭",
+      "prices": [
+        {
+          "amount": 18.9
+        }
+      ]
+    },
+    {
+      "id": "D04",
+      "category": "local-delights",
+      "name": "Nasi Lemak Sambal Sotong",
+      "zh": "叁巴鱿鱼椰浆饭",
+      "prices": [
+        {
+          "amount": 19.8
+        }
+      ]
+    },
+    {
+      "id": "D05",
+      "category": "local-delights",
+      "name": "Nasi Lemak Sambal Prawn",
+      "zh": "叁巴虾椰浆饭",
+      "prices": [
+        {
+          "amount": 19.8
+        }
+      ]
+    },
+    {
+      "id": "D06",
+      "category": "local-delights",
+      "name": "Nasi Lemak Ayam Berempah",
+      "zh": "娘惹香料炸鸡椰浆饭",
+      "prices": [
+        {
+          "amount": 18.9
+        }
+      ]
+    },
+    {
+      "id": "D07",
+      "category": "local-delights",
+      "name": "Chicken Berempah",
+      "zh": "娘惹香料炸鸡",
+      "prices": [
+        {
+          "amount": 12.8
+        }
+      ]
+    },
+    {
+      "id": "D08",
+      "category": "local-delights",
+      "name": "Nasi Lemak Sambal (Biasa)",
+      "zh": "叁巴椰浆饭",
+      "prices": [
+        {
+          "amount": 6.5
+        }
+      ]
+    },
+    {
+      "id": "D09",
+      "category": "local-delights",
+      "name": "Coconut Rice",
+      "zh": "椰浆饭",
+      "prices": [
+        {
+          "amount": 4
+        }
+      ]
+    },
+    {
+      "id": "D10",
+      "category": "local-delights",
+      "name": "Egg Sunny Side Up",
+      "zh": "荷包蛋",
+      "prices": [
+        {
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "D11",
+      "category": "local-delights",
+      "name": "Mee Siam",
+      "zh": "娘惹米暹",
+      "prices": [
+        {
+          "amount": 9.8
+        }
+      ]
+    },
+    {
+      "id": "D12",
+      "category": "local-delights",
+      "name": "Char Kuay Teow (Seafood)",
+      "zh": "海鲜炒粿条",
+      "prices": [
+        {
+          "amount": 18.8
+        }
+      ]
+    },
+    {
+      "id": "D13",
+      "category": "local-delights",
+      "name": "Mee Siam Curry Chicken",
+      "zh": "咖喱鸡娘惹米暹",
+      "prices": [
+        {
+          "amount": 17.8
+        }
+      ]
+    },
+    {
+      "id": "D14",
+      "category": "local-delights",
+      "name": "Mee Siam Chicken Berempah",
+      "zh": "娘惹香料炸鸡米暹",
+      "prices": [
+        {
+          "amount": 17.8
+        }
+      ]
+    },
+    {
+      "id": "D15",
+      "category": "local-delights",
+      "name": "Nyonya Fried Rice",
+      "zh": "娘惹炒饭",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "D16",
+      "category": "local-delights",
+      "name": "BB Mee Goreng",
+      "zh": "BB炒面",
+      "prices": [
+        {
+          "amount": 17.8
+        }
+      ]
+    },
+    {
+      "id": "D17",
+      "category": "local-delights",
+      "name": "Nyonya Fried Rice with Chicken Chop",
+      "zh": "鸡扒娘惹炒饭",
+      "prices": [
+        {
+          "amount": 23.8
+        }
+      ]
+    },
+    {
+      "id": "D18",
+      "category": "local-delights",
+      "name": "Nyonya Laksa",
+      "zh": "娘惹叻沙",
+      "prices": [
+        {
+          "amount": 18.8
+        }
+      ]
+    },
+    {
+      "id": "D19",
+      "category": "local-delights",
+      "name": "Nasi Lemak Goreng with Chicken Chop",
+      "zh": "鸡扒香炒椰浆饭",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "D20",
+      "category": "local-delights",
+      "name": "Nasi Goreng Kampung",
+      "zh": "家乡炒饭",
+      "prices": [
+        {
+          "amount": 23.8
+        }
+      ]
+    },
+    {
+      "id": "E01",
+      "category": "sets",
+      "name": "Pongteh Chicken Set",
+      "zh": "娘惹豆酱马铃薯焖鸡套餐",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "category": "sets",
+      "name": "Nyonya Butter Milk Chicken Set",
+      "zh": "娘惹奶油鸡套餐",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "category": "sets",
+      "name": "Curry Chicken Set",
+      "zh": "马铃薯咖喱鸡套餐",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "category": "sets",
+      "name": "Nyonya Braised Beef Set",
+      "zh": "娘惹香料红烧牛肉套餐",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "E05",
+      "category": "sets",
+      "name": "Scallion Ginger Fish Set",
+      "zh": "姜葱鱼片套餐",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "E06",
+      "category": "sets",
+      "name": "Assam Fish Fillet Set",
+      "zh": "亚叁酸辣鱼片套餐",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "E07",
+      "category": "sets",
+      "name": "Sambal Prawn Set",
+      "zh": "叁巴虾套餐",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "E08",
+      "category": "sets",
+      "name": "Sambal Sotong Set",
+      "zh": "叁巴鱿鱼套餐",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "C01",
+      "category": "soups",
+      "name": "Soup of the Day",
+      "zh": "每日精选汤",
+      "prices": [
+        {
+          "amount": 18.8
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "category": "soups",
+      "name": "Itik Tim Soup",
+      "zh": "娘惹咸菜鸭汤",
+      "prices": [
+        {
+          "amount": 33.8
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "category": "soups",
+      "name": "Chicken Salted Vegetables & Tofu Soup",
+      "zh": "咸菜鸡汤",
+      "prices": [
+        {
+          "amount": 29
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "category": "soups",
+      "name": "Tom Yum Soup",
+      "zh": "冬阴功汤",
+      "prices": [
+        {
+          "amount": 33.8
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "category": "chicken",
+      "name": "BB Satay",
+      "zh": "BB沙爹",
+      "prices": [
+        {
+          "amount": 22.8
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "category": "chicken",
+      "name": "Nyonya Pandan Chicken",
+      "zh": "娘惹班兰鸡",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "category": "chicken",
+      "name": "BB Sauce Chicken",
+      "zh": "BB酱煎炸鸡",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "category": "chicken",
+      "name": "Rendang Chicken",
+      "zh": "仁当鸡",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "category": "chicken",
+      "name": "Curry Chicken",
+      "zh": "马铃薯咖喱鸡",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "category": "chicken",
+      "name": "Pongteh Chicken",
+      "zh": "娘惹豆酱马铃薯焖鸡",
+      "prices": [
+        {
+          "amount": 32
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "category": "chicken",
+      "name": "Kapitan Curry Chicken",
+      "zh": "甲必丹咖喱鸡",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "category": "chicken",
+      "name": "Ayam Sioh",
+      "zh": "娘惹香料焖鸡",
+      "prices": [
+        {
+          "amount": 29.8
+        }
+      ]
+    },
+    {
+      "id": "G01",
+      "category": "beef",
+      "name": "Wagyu Rendang",
+      "zh": "仁当和牛",
+      "prices": [
+        {
+          "amount": 56
+        }
+      ]
+    },
+    {
+      "id": "G02",
+      "category": "beef",
+      "name": "Tamarind Black Pepper Beef",
+      "zh": "亚叁黑胡椒牛肉",
+      "prices": [
+        {
+          "amount": 36
+        }
+      ]
+    },
+    {
+      "id": "G03",
+      "category": "beef",
+      "name": "Nyonya Braised Beef",
+      "zh": "娘惹香料红烧牛肉",
+      "prices": [
+        {
+          "amount": 36
+        }
+      ]
+    },
+    {
+      "id": "H06",
+      "category": "fish",
+      "name": "Nyonya Curry Fish Head",
+      "zh": "娘惹咖喱鱼头",
+      "prices": [
+        {
+          "amount": 68
+        }
+      ]
+    },
+    {
+      "id": "H08",
+      "category": "fish",
+      "name": "Asam Pedas Sting Ray",
+      "zh": "亚叁酸辣魔鬼鱼",
+      "prices": [
+        {
+          "amount": 79.8
+        }
+      ]
+    },
+    {
+      "id": "H09",
+      "category": "fish",
+      "name": "Sting Ray Sambal Portuguese",
+      "zh": "葡式叁巴魔鬼鱼",
+      "prices": [
+        {
+          "amount": 78
+        }
+      ]
+    },
+    {
+      "id": "I01",
+      "category": "prawns",
+      "name": "Lemak Nanas Prawn",
+      "zh": "黄梨咖喱虾",
+      "prices": [
+        {
+          "amount": 43
+        }
+      ]
+    },
+    {
+      "id": "I02",
+      "category": "prawns",
+      "name": "Sambal Petai Prawn",
+      "zh": "叁巴臭豆虾",
+      "prices": [
+        {
+          "amount": 43
+        }
+      ]
+    },
+    {
+      "id": "I03",
+      "category": "prawns",
+      "name": "Assam Fried Prawn",
+      "zh": "亚叁煎虾",
+      "prices": [
+        {
+          "amount": 48
+        }
+      ]
+    },
+    {
+      "id": "I04",
+      "category": "prawns",
+      "name": "Lemak Chili Api Prawn",
+      "zh": "小辣椒椰奶虾",
+      "prices": [
+        {
+          "amount": 43
+        }
+      ]
+    },
+    {
+      "id": "I05",
+      "category": "prawns",
+      "name": "Nyonya Curry River Prawn with Meehoon",
+      "zh": "娘惹咖喱生虾米粉",
+      "prices": [
+        {
+          "amount": 65
+        }
+      ]
+    },
+    {
+      "id": "J01",
+      "category": "squid",
+      "name": "Honey Sotong",
+      "zh": "蜜糖鱿鱼",
+      "prices": [
+        {
+          "amount": 32
+        }
+      ]
+    },
+    {
+      "id": "J02",
+      "category": "squid",
+      "name": "Sambal Petai Sotong",
+      "zh": "叁巴臭豆鱿鱼",
+      "prices": [
+        {
+          "amount": 32
+        }
+      ]
+    },
+    {
+      "id": "J03",
+      "category": "squid",
+      "name": "Sambal Sotong",
+      "zh": "叁巴鱿鱼",
+      "prices": [
+        {
+          "amount": 30
+        }
+      ]
+    },
+    {
+      "id": "J04",
+      "category": "squid",
+      "name": "Sotong Bakar Sambal Portuguese",
+      "zh": "葡式叁巴烤鱿鱼",
+      "prices": [
+        {
+          "amount": 38
+        }
+      ]
+    },
+    {
+      "id": "K01",
+      "category": "vegetables",
+      "name": "Joo Hoo Char",
+      "zh": "鱿鱼丝炒沙葛",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "K02",
+      "category": "vegetables",
+      "name": "Sambal Petai",
+      "zh": "叁巴臭豆",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "K03",
+      "category": "vegetables",
+      "name": "BB Crispy Brinjal",
+      "zh": "BB酥炸茄子",
+      "prices": [
+        {
+          "amount": 25.8
+        }
+      ]
+    },
+    {
+      "id": "K04",
+      "category": "vegetables",
+      "name": "Kangkung Garlic",
+      "zh": "蒜炒蕹菜",
+      "prices": [
+        {
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "id": "K05",
+      "category": "vegetables",
+      "name": "Kangkung Belacan",
+      "zh": "马来风光",
+      "prices": [
+        {
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "id": "K06",
+      "category": "vegetables",
+      "name": "Kailan Salted Fish",
+      "zh": "咸鱼芥兰",
+      "prices": [
+        {
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "id": "K07",
+      "category": "vegetables",
+      "name": "Kerabu Ladies Finger",
+      "zh": "凉拌秋葵",
+      "prices": [
+        {
+          "amount": 19
+        }
+      ]
+    },
+    {
+      "id": "K08",
+      "category": "vegetables",
+      "name": "Stir Fried Kailan",
+      "zh": "清炒芥兰",
+      "prices": [
+        {
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "K09",
+      "category": "vegetables",
+      "name": "French Bean Sambal Belacan",
+      "zh": "叁巴四季豆",
+      "prices": [
+        {
+          "amount": 24.8
+        }
+      ]
+    },
+    {
+      "id": "K10",
+      "category": "vegetables",
+      "name": "Mixed Vegie with Sambal Belacan",
+      "zh": "叁巴杂菜",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "K11",
+      "category": "vegetables",
+      "name": "Scrambled Egg Bitter Gourd",
+      "zh": "苦瓜炒蛋",
+      "prices": [
+        {
+          "amount": 24.8
+        }
+      ]
+    },
+    {
+      "id": "K12",
+      "category": "vegetables",
+      "name": "Claypot Curry Vegetables",
+      "zh": "砂煲咖喱杂菜",
+      "prices": [
+        {
+          "amount": 28
+        }
+      ]
+    },
+    {
+      "id": "K13",
+      "category": "vegetables",
+      "name": "Stir Fried Cabbage with Dried Shrimp",
+      "zh": "虾米炒包菜",
+      "prices": [
+        {
+          "amount": 22
+        }
+      ]
+    },
+    {
+      "id": "K14",
+      "category": "vegetables",
+      "name": "Paku Pakis Garlic",
+      "zh": "蒜炒巴菇菜",
+      "prices": [
+        {
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "K15",
+      "category": "vegetables",
+      "name": "Paku Pakis Belacan",
+      "zh": "叁巴巴菇菜",
+      "prices": [
+        {
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "K16",
+      "category": "vegetables",
+      "name": "Paku Pakis Kerabu",
+      "zh": "凉拌巴菇菜",
+      "prices": [
+        {
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "K17",
+      "category": "vegetables",
+      "name": "Paku Pakis Gulai Lemak",
+      "zh": "椰奶巴菇菜",
+      "prices": [
+        {
+          "amount": 25
+        }
+      ]
+    },
+    {
+      "id": "L01",
+      "category": "tofu-eggs",
+      "name": "BB Tofu",
+      "zh": "BB豆腐",
+      "prices": [
+        {
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "category": "tofu-eggs",
+      "name": "Fried Crispy Tofu",
+      "zh": "酥炸豆腐",
+      "prices": [
+        {
+          "amount": 23
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "category": "tofu-eggs",
+      "name": "Choi Po Tofu",
+      "zh": "菜脯豆腐",
+      "prices": [
+        {
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "category": "tofu-eggs",
+      "name": "Egg Foo Yong",
+      "zh": "芙蓉蛋",
+      "prices": [
+        {
+          "amount": 18
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "category": "tofu-eggs",
+      "name": "Cincalok Omelette",
+      "zh": "虾酱煎蛋",
+      "prices": [
+        {
+          "amount": 23.8
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "category": "tofu-eggs",
+      "name": "Egg Belanda",
+      "zh": "荷兰蛋",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "category": "tofu-eggs",
+      "name": "Bibi Egg",
+      "zh": "Bibi蛋",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "R01",
+      "category": "tofu-eggs",
+      "name": "White Rice",
+      "zh": "白饭",
+      "prices": [
+        {
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "B01",
+      "category": "local-bites-dessert",
+      "name": "Kaya Toast",
+      "zh": "咖椰烤面包",
+      "prices": [
+        {
+          "amount": 5.5
+        }
+      ]
+    },
+    {
+      "id": "B02",
+      "category": "local-bites-dessert",
+      "name": "Kaya Steam",
+      "zh": "咖椰蒸面包",
+      "prices": [
+        {
+          "amount": 5.5
+        }
+      ]
+    },
+    {
+      "id": "B03",
+      "category": "local-bites-dessert",
+      "name": "Curry Toast",
+      "zh": "咖喱烤面包",
+      "prices": [
+        {
+          "amount": 13.9
+        }
+      ]
+    },
+    {
+      "id": "B04",
+      "category": "local-bites-dessert",
+      "name": "Half Boiled Egg",
+      "zh": "半熟蛋",
+      "prices": [
+        {
+          "amount": 4.9
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "category": "local-bites-dessert",
+      "name": "Cendol Shaved Ice",
+      "zh": "煎蕊刨冰",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "category": "local-bites-dessert",
+      "name": "Ice Kacang ABC",
+      "zh": "杂豆冰",
+      "prices": [
+        {
+          "amount": 11
+        }
+      ]
+    },
+    {
+      "id": "P01",
+      "category": "drinks",
+      "name": "Kopi",
+      "zh": "咖啡",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P02",
+      "category": "drinks",
+      "name": "Cham",
+      "zh": "鸳鸯",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P03",
+      "category": "drinks",
+      "name": "Teh",
+      "zh": "奶茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P04",
+      "category": "drinks",
+      "name": "Kopi C",
+      "zh": "淡奶咖啡",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P05",
+      "category": "drinks",
+      "name": "Cham C",
+      "zh": "淡奶鸳鸯",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P06",
+      "category": "drinks",
+      "name": "Teh C",
+      "zh": "淡奶茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5.9
+        },
+        {
+          "label": "Cold",
+          "amount": 6.9
+        }
+      ]
+    },
+    {
+      "id": "P07",
+      "category": "drinks",
+      "name": "Kopi O",
+      "zh": "黑咖啡",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5
+        },
+        {
+          "label": "Cold",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "P08",
+      "category": "drinks",
+      "name": "Teh O",
+      "zh": "红茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 5
+        },
+        {
+          "label": "Cold",
+          "amount": 6
+        }
+      ]
+    },
+    {
+      "id": "P09",
+      "category": "drinks",
+      "name": "Milo",
+      "zh": "美禄",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 6.9
+        },
+        {
+          "label": "Cold",
+          "amount": 7.9
+        }
+      ]
+    },
+    {
+      "id": "P10",
+      "category": "drinks",
+      "name": "Mineral Water",
+      "zh": "矿泉水",
+      "prices": [
+        {
+          "amount": 3.2
+        }
+      ]
+    },
+    {
+      "id": "P11",
+      "category": "drinks",
+      "name": "Chinese Tea",
+      "zh": "中国茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 3
+        },
+        {
+          "label": "Cold",
+          "amount": 3
+        }
+      ]
+    },
+    {
+      "id": "P12",
+      "category": "drinks",
+      "name": "Apple Juice",
+      "zh": "苹果汁",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P13",
+      "category": "drinks",
+      "name": "Orange Juice",
+      "zh": "橙汁",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P14",
+      "category": "drinks",
+      "name": "Kasturi Assamboi",
+      "zh": "桔子酸梅",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P15",
+      "category": "drinks",
+      "name": "Watermelon Juice",
+      "zh": "西瓜汁",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P16",
+      "category": "drinks",
+      "name": "Carrot Juice",
+      "zh": "红萝卜汁",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P17",
+      "category": "drinks",
+      "name": "Carrot Milk",
+      "zh": "红萝卜奶",
+      "prices": [
+        {
+          "amount": 12.5
+        }
+      ]
+    },
+    {
+      "id": "P18",
+      "category": "drinks",
+      "name": "Soya",
+      "zh": "豆奶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 7
+        },
+        {
+          "label": "Cold",
+          "amount": 6.5
+        }
+      ]
+    },
+    {
+      "id": "P19",
+      "category": "drinks",
+      "name": "Grass Jelly Chinchow",
+      "zh": "凉粉",
+      "prices": [
+        {
+          "amount": 5.5
+        }
+      ]
+    },
+    {
+      "id": "P20",
+      "category": "drinks",
+      "name": "Soya Grass Jelly",
+      "zh": "豆奶凉粉",
+      "prices": [
+        {
+          "amount": 7.5
+        }
+      ]
+    },
+    {
+      "id": "P21",
+      "category": "drinks",
+      "name": "Sirap Bandung",
+      "zh": "玫瑰奶",
+      "prices": [
+        {
+          "amount": 7.5
+        }
+      ]
+    },
+    {
+      "id": "P22",
+      "category": "drinks",
+      "name": "Bandung Grass Jelly",
+      "zh": "玫瑰奶凉粉",
+      "prices": [
+        {
+          "amount": 8
+        }
+      ]
+    },
+    {
+      "id": "P23",
+      "category": "drinks",
+      "name": "Lemon Serai Pea Tea",
+      "zh": "柠檬香茅蝶豆花茶",
+      "prices": [
+        {
+          "label": "Hot",
+          "amount": 7
+        },
+        {
+          "label": "Cold",
+          "amount": 6.5
+        }
+      ]
+    },
+    {
+      "id": "P24",
+      "category": "drinks",
+      "name": "Fresh Coconut",
+      "zh": "新鲜椰子",
+      "prices": [
+        {
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "soft-drinks",
+      "category": "drinks",
+      "name": "100Plus / Coca-Cola / Coke Zero",
+      "zh": "汽水",
+      "prices": [
+        {
+          "amount": 4.8
+        }
+      ]
+    },
+    {
+      "id": "P25",
+      "category": "drinks",
+      "name": "Red Bean Ice Blended",
+      "zh": "红豆冰沙",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P26",
+      "category": "drinks",
+      "name": "Ice Cendol Cup",
+      "zh": "煎蕊杯",
+      "prices": [
+        {
+          "amount": 11.5
+        }
+      ]
+    },
+    {
+      "id": "P27",
+      "category": "drinks",
+      "name": "Fizzy Honey Lemon",
+      "zh": "蜂蜜柠檬气泡饮",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "P28",
+      "category": "drinks",
+      "name": "3 Layer Tea",
+      "zh": "三色奶茶",
+      "prices": [
+        {
+          "amount": 12.5
+        }
+      ]
+    },
+    {
+      "id": "P29",
+      "category": "drinks",
+      "name": "Pandan Cooler with Basil Seed",
+      "zh": "班兰罗勒籽饮",
+      "prices": [
+        {
+          "amount": 9
+        }
+      ]
+    },
+    {
+      "id": "H10",
+      "category": "fish",
+      "name": "Nyonya Assam Whole Fish (Snapper)",
+      "zh": "娘惹亚叁全鱼（红鲷鱼）",
+      "prices": [
+        {
+          "amount": 85
+        }
+      ]
+    },
+    {
+      "id": "H11",
+      "category": "fish",
+      "name": "Nyonya Assam Fish Fillet",
+      "zh": "娘惹亚叁鱼片",
+      "prices": [
+        {
+          "amount": 88
+        }
+      ]
+    },
+    {
+      "id": "H12",
+      "category": "fish",
+      "name": "Chili Garam Fish Fillet",
+      "zh": "辣椒盐香鱼片",
+      "prices": [
+        {
+          "amount": 88
+        }
+      ]
+    },
+    {
+      "id": "H13",
+      "category": "fish",
+      "name": "Kerabu Mango Fish Fillet",
+      "zh": "芒果沙拉鱼片",
+      "prices": [
+        {
+          "amount": 88
+        }
+      ]
+    }
+  ]
+}

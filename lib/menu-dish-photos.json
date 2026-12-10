@@ -1,0 +1,410 @@
+{
+  "F08": {
+    "src": "/assets/menu/dishes/f08.webp",
+    "width": 1000,
+    "height": 667,
+    "source": " F08 Ayam Sioh.jpg"
+  },
+  "A01": {
+    "src": "/assets/menu/dishes/a01.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "A01 Otak-otak.jpg"
+  },
+  "A02": {
+    "src": "/assets/menu/dishes/a02.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "A02 Pie Tee.jpg"
+  },
+  "A03": {
+    "src": "/assets/menu/dishes/a03.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "A03 PULUT KUNING WITH CURRY CHICKEN.jpg"
+  },
+  "A04": {
+    "src": "/assets/menu/dishes/a04.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "A04 ACAR AWAK.jpg"
+  },
+  "A05": {
+    "src": "/assets/menu/dishes/a05.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "A05 CHICKEN LOHBAK_.jpg"
+  },
+  "A06": {
+    "src": "/assets/menu/dishes/a06.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "A06 Kerabu Mango.jpg"
+  },
+  "C03": {
+    "src": "/assets/menu/dishes/c03.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "C03 Chicken Salted vegetables & tofu soup.jpg"
+  },
+  "C04": {
+    "src": "/assets/menu/dishes/c04.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "C04 Tom Yum Soup.jpg"
+  },
+  "D01": {
+    "src": "/assets/menu/dishes/d01.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "D01 Nasi Lemak Rendang Chicken.jpg"
+  },
+  "D02": {
+    "src": "/assets/menu/dishes/d02.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "D02 Nasi Lemak Rendang Wagyu.jpg"
+  },
+  "D03": {
+    "src": "/assets/menu/dishes/d03.webp",
+    "width": 1000,
+    "height": 669,
+    "source": "D03 Nasi Lemak Curry Chicken.jpg"
+  },
+  "D04": {
+    "src": "/assets/menu/dishes/d04.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "D04 Nasi Lemak Sambal Sotong.jpg"
+  },
+  "D05": {
+    "src": "/assets/menu/dishes/d05.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "D05 Nasi Lemak Sambal Prawn.jpg"
+  },
+  "D06": {
+    "src": "/assets/menu/dishes/d06.webp",
+    "width": 1000,
+    "height": 714,
+    "source": "D06 Nasi Lemak Ayam Berempah.jpg"
+  },
+  "D12": {
+    "src": "/assets/menu/dishes/d12.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "D12 Char Kuay Teow.jpg"
+  },
+  "D13": {
+    "src": "/assets/menu/dishes/d13.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "D13 Mee Siam Curry Chicken.jpg"
+  },
+  "D14": {
+    "src": "/assets/menu/dishes/d14.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "D14 Mee Siam Chicken Berempah.jpg"
+  },
+  "D15": {
+    "src": "/assets/menu/dishes/d15.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "D15 NYONYA FRIED RICE.jpg"
+  },
+  "D16": {
+    "src": "/assets/menu/dishes/d16.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "D16 BB MEE GORENG.jpg"
+  },
+  "D17": {
+    "src": "/assets/menu/dishes/d17.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "D17 NYONYA FRIED RICE WITH CHICKEN CHOP.jpg"
+  },
+  "D18": {
+    "src": "/assets/menu/dishes/d18.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "D18 NYONYA LAKSA.jpg"
+  },
+  "D19": {
+    "src": "/assets/menu/dishes/d19.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "D19 NASI LEMAK GORENG WITH CHICKEN CHOP.jpg"
+  },
+  "D20": {
+    "src": "/assets/menu/dishes/d20.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "D20 NASI GORENG KAMPUNG.jpg"
+  },
+  "E01": {
+    "src": "/assets/menu/dishes/e01.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "E01 - Pongteh Chicken Set.jpg"
+  },
+  "E02": {
+    "src": "/assets/menu/dishes/e02.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "E02 - Nyonya Butter Milik Chicken Set.jpg"
+  },
+  "E03": {
+    "src": "/assets/menu/dishes/e03.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "E03 - Curry Chicken Set.jpg"
+  },
+  "E04": {
+    "src": "/assets/menu/dishes/e04.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "E04 - Nyonya Braised Beef Set.jpg"
+  },
+  "E05": {
+    "src": "/assets/menu/dishes/e05.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "E05 - Scallion Ginger Fish Set.jpg"
+  },
+  "E06": {
+    "src": "/assets/menu/dishes/e06.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "E06 - Assam fish fillet set_.jpg"
+  },
+  "E07": {
+    "src": "/assets/menu/dishes/e07.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "E07 - Sambal Prawn Set.jpg"
+  },
+  "E08": {
+    "src": "/assets/menu/dishes/e08.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "E08 - Sambal Sotong Set.jpg"
+  },
+  "F01": {
+    "src": "/assets/menu/dishes/f01.webp",
+    "width": 714,
+    "height": 1000,
+    "source": "F01 BB SATAY.jpg"
+  },
+  "F02": {
+    "src": "/assets/menu/dishes/f02.webp",
+    "width": 714,
+    "height": 1000,
+    "source": "F02 NYONYA PANDAN CHICKEN.jpg"
+  },
+  "F03": {
+    "src": "/assets/menu/dishes/f03.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "F03 BB SAUCE CHICKEN.jpg"
+  },
+  "F04": {
+    "src": "/assets/menu/dishes/f04.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "F04 RENDANG CHICKEN_.jpg"
+  },
+  "F05": {
+    "src": "/assets/menu/dishes/f05.webp",
+    "width": 714,
+    "height": 1000,
+    "source": "F05 Curry Chicken.jpg"
+  },
+  "F06": {
+    "src": "/assets/menu/dishes/f06.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "F06 Pongteh Chicken.jpg"
+  },
+  "F07": {
+    "src": "/assets/menu/dishes/f07.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "F07 KAPITAN CURRY CHICKEN _.jpg"
+  },
+  "G01": {
+    "src": "/assets/menu/dishes/g01.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "G01 WAGYU RENDANG.jpg"
+  },
+  "G03": {
+    "src": "/assets/menu/dishes/g03.webp",
+    "width": 667,
+    "height": 1000,
+    "source": "G03 NYONYA BRAISED BEEF.jpg"
+  },
+  "H06": {
+    "src": "/assets/menu/dishes/h06.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "H06 Nyonya Curry Fish Head.jpg"
+  },
+  "H08": {
+    "src": "/assets/menu/dishes/h08.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "H08 ASSAM PEDAS STING RAY.jpg"
+  },
+  "H09": {
+    "src": "/assets/menu/dishes/h09.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "H09 STING RAY SAMBAL PORTUGUESE.jpg"
+  },
+  "I01": {
+    "src": "/assets/menu/dishes/i01.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "I01 LEMAK NANAS PRAWN_.jpg"
+  },
+  "I02": {
+    "src": "/assets/menu/dishes/i02.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "I02 SAMBAL PETAI PRAWN.jpg"
+  },
+  "I03": {
+    "src": "/assets/menu/dishes/i03.webp",
+    "width": 714,
+    "height": 1000,
+    "source": "I03 ASSAM FRIED PRAWN.jpg"
+  },
+  "I05": {
+    "src": "/assets/menu/dishes/i05.webp",
+    "width": 714,
+    "height": 1000,
+    "source": "I05 NYONYA CURRY RIVER PRAWN WITH MEEHOON.jpg"
+  },
+  "J01": {
+    "src": "/assets/menu/dishes/j01.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "J01 HONEY SOTONG.jpg"
+  },
+  "J02": {
+    "src": "/assets/menu/dishes/j02.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "J02 SAMBAL PETAI SOTONG.jpg"
+  },
+  "J04": {
+    "src": "/assets/menu/dishes/j04.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "J04 SOTONG BAKAR SAMBAL PORTUGUESE_.jpg"
+  },
+  "K01": {
+    "src": "/assets/menu/dishes/k01.webp",
+    "width": 714,
+    "height": 1000,
+    "source": "K01 JOO HOO CHAR.jpg"
+  },
+  "K02": {
+    "src": "/assets/menu/dishes/k02-updated.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "K02 Sambal Petai.jpg"
+  },
+  "K03": {
+    "src": "/assets/menu/dishes/k03.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "K03 BB Crispy Brinjal.jpg"
+  },
+  "K04": {
+    "src": "/assets/menu/dishes/k04.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "K04 Kangkung Garlic.jpg"
+  },
+  "K05": {
+    "src": "/assets/menu/dishes/k05.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "K05 Kangkung Belacan.jpg"
+  },
+  "K06": {
+    "src": "/assets/menu/dishes/k06.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "K06 Kailan Salted Fish.jpg"
+  },
+  "K07": {
+    "src": "/assets/menu/dishes/k07.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "K07 KERABU LADIES FINGER_.jpg"
+  },
+  "K16": {
+    "src": "/assets/menu/dishes/k16.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "K16 PAKU PAKIS KERABU_.jpg"
+  },
+  "L01": {
+    "src": "/assets/menu/dishes/l01.webp",
+    "width": 714,
+    "height": 1000,
+    "source": "L01 BB TOFU.jpg"
+  },
+  "L02": {
+    "src": "/assets/menu/dishes/l02.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "L02 FRIED CRISPY TOFU.jpg"
+  },
+  "L03": {
+    "src": "/assets/menu/dishes/l03.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "L03 CHOI PO TOFU.jpg"
+  },
+  "L04": {
+    "src": "/assets/menu/dishes/l04.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "L04 Egg Foo Yong.png"
+  },
+  "L05": {
+    "src": "/assets/menu/dishes/l05.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "L05 Cincalok Omellete.jpg"
+  },
+  "L06": {
+    "src": "/assets/menu/dishes/l06.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "L06 EGG BELANDA_.jpg"
+  },
+  "L07": {
+    "src": "/assets/menu/dishes/l07.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "L07 BIBI EGG.jpg"
+  },
+  "M01": {
+    "src": "/assets/menu/dishes/m01.webp",
+    "width": 714,
+    "height": 1000,
+    "source": "M01 CENDOL_.jpg"
+  },
+  "M02": {
+    "src": "/assets/menu/dishes/m02.webp",
+    "width": 1000,
+    "height": 667,
+    "source": "M02 ICE KACANG ABC.jpg"
+  }
+}
