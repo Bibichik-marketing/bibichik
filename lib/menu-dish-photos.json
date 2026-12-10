@@ -415,5 +415,12 @@
     "width": 1000,
     "height": 667,
     "source": "M02 ICE KACANG ABC.jpg"
+  },
+  "B03": {
+    "src": "/assets/menu/dishes/b03.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "B03 CURRY TOAST .jpg",
+    "objectPosition": "50% 58%"
   }
 }
