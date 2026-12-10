@@ -2,7 +2,7 @@ import photos from './menu-dish-photos.json';
 import data from './restaurant-menu-data.json';
 import type {MenuItem,Outlet} from './restaurant-menu';
 
-type DishPhoto={src:string;width:number;height:number;source:string;isPlaceholder?:boolean};
+type DishPhoto={src:string;width:number;height:number;source:string;objectPosition?:string;isPlaceholder?:boolean};
 const dishPhotos:Record<string,DishPhoto>=photos;
 const normalize=(name:string)=>name.toLowerCase().replace(/\ba5\b/g,'').replace(/[^a-z0-9]/g,'');
 const photosByName=new Map(data.sunway.flatMap(item=>dishPhotos[item.id]?[[normalize(item.name),dishPhotos[item.id]] as const]:[]));

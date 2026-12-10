@@ -5,6 +5,7 @@ import {Search,ArrowDown,ArrowUpRight} from 'lucide-react';
 import {copy,pathFor,type Locale} from '@/lib/i18n';
 import {categoryName,menuCategories,restaurantMenu,menuUI,allDayNote,type Outlet} from '@/lib/restaurant-menu';
 import {dishPhoto} from '@/lib/menu-dish-images';
+import {menuItemName} from '@/lib/menu-item-name';
 import {originalMenuNote} from '@/lib/menu-original-notes';
 import {drinkCategories,drinkCategory} from '@/lib/menu-drink-categories';
 
@@ -37,7 +38,7 @@ export default function NativeMenu({locale,initialOutlet='sunway'}:{locale:Local
   if(!normalized)return item.category===category[0]&&(category[0]!=='drinks'||drinkCategory(item.id,initialOutlet)===selectedDrinkCategory[0]);
   const itemCategory=categories.find(c=>c[0]===item.category)!;
   const drinkGroup=item.category==='drinks'?drinkCategories.find(c=>c[0]===drinkCategory(item.id,initialOutlet)):undefined;
-  return `${item.name} ${item.zh} ${item.id} ${originalMenuNote(item,initialOutlet,locale)||''} ${itemCategory[1]} ${categoryName(itemCategory,locale)} ${drinkGroup?categoryName(drinkGroup,locale):''}`.toLocaleLowerCase().includes(normalized);
+  return `${item.name} ${menuItemName(item,locale)} ${item.zh} ${item.id} ${originalMenuNote(item,initialOutlet,locale)||''} ${itemCategory[1]} ${categoryName(itemCategory,locale)} ${drinkGroup?categoryName(drinkGroup,locale):''}`.toLocaleLowerCase().includes(normalized);
  });
  const resultCategories=normalized?categories.filter(c=>visible.some(item=>item.category===c[0])):[category];
  const international=locale==='ja'||locale==='ko';
@@ -81,10 +82,10 @@ export default function NativeMenu({locale,initialOutlet='sunway'}:{locale:Local
     const photo=dishPhoto(item,initialOutlet);
     const originalNote=originalMenuNote(item,initialOutlet,locale);
     return <article className={`web-menu-dish-card ${photo?'with-photo':'text-only'} ${item.category==='drinks'?'web-menu-drink':''}`} key={item.id}>
-     {photo&&<img className="web-menu-dish-photo" src={photo.src} alt={photo.isPlaceholder?photoSoonLabels[locale]:locale==='zh'?item.zh||item.name:item.name} width={photo.width} height={photo.height} loading="lazy"/>}
+     {photo&&<img className="web-menu-dish-photo" style={{objectPosition:photo.objectPosition||'center center'}} src={photo.src} alt={photo.isPlaceholder?photoSoonLabels[locale]:menuItemName(item,locale)} width={photo.width} height={photo.height} loading="lazy"/>}
      <div className="web-menu-item">
       <div className="web-menu-item-copy"><span className="web-menu-code">{item.id==='soft-drinks'?'':item.id}</span>
-       <h3>{locale==='zh'?item.zh||item.name:item.name}</h3>
+       <h3>{menuItemName(item,locale)}</h3>
        {locale==='zh'&&item.zh&&<p lang="en">{item.name}</p>}
        {originalNote&&<p className="web-menu-original-note" lang={locale}>{originalNote}</p>}
       </div>

@@ -357,7 +357,7 @@ footer{padding-block:40px 20px}.footer-grid{gap:28px}.footer-grid .brand img{wid
 .web-menu-category-toolbar .web-menu-section-heading{margin:0}
 .web-menu-dish-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 26px;align-items:start}
 .web-menu-dish-card{min-width:0;overflow:hidden}
-.web-menu-dish-photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
+.web-menu-dish-photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;object-position:center center;background:var(--cream);border-radius:12px}
 .web-menu-dish-card .web-menu-item{padding:18px 0 20px;min-height:108px}
 .web-menu-dish-card.text-only{border-top:0}
 .web-menu-dish-card .web-menu-prices{padding-top:20px}
