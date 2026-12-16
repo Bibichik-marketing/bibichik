@@ -13,6 +13,7 @@ const ss2PhotoAliases:Record<string,string>={
  '065':'M01', // Cendol.
 };
 export function dishPhoto(item:MenuItem,outlet:Outlet):DishPhoto|undefined{
+ if(outlet==='ss2'&&item.category==='add-ons'&&(item.id==='009'||item.id==='010'))return {src:'/assets/menu/dishes/coming.png',width:1080,height:809,source:'coming.png',isPlaceholder:true};
  const photo=outlet==='sunway'?dishPhotos[item.id]:dishPhotos[ss2PhotoAliases[item.id]]||photosByName.get(normalize(item.name));
  if(photo||item.category==='drinks')return photo;
  return {src:'/assets/menu/dishes/coming.png',width:1080,height:809,source:'coming.png',isPlaceholder:true};

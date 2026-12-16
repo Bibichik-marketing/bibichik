@@ -1560,7 +1560,7 @@
     },
     {
       "id": "009",
-      "category": "nasi-lemak",
+      "category": "add-ons",
       "name": "Curry Chicken",
       "zh": "咖喱鸡",
       "prices": [
@@ -1571,7 +1571,7 @@
     },
     {
       "id": "010",
-      "category": "nasi-lemak",
+      "category": "add-ons",
       "name": "Rendang Chicken",
       "zh": "仁当鸡",
       "prices": [
@@ -1582,7 +1582,7 @@
     },
     {
       "id": "011",
-      "category": "nasi-lemak",
+      "category": "add-ons",
       "name": "Sambal Sotong",
       "zh": "叁巴鱿鱼",
       "prices": [
@@ -1593,7 +1593,7 @@
     },
     {
       "id": "012",
-      "category": "nasi-lemak",
+      "category": "add-ons",
       "name": "Sambal Prawn",
       "zh": "叁巴虾",
       "prices": [
@@ -1604,7 +1604,7 @@
     },
     {
       "id": "013",
-      "category": "nasi-lemak",
+      "category": "add-ons",
       "name": "Chicken Berempah",
       "zh": "娘惹香料炸鸡",
       "prices": [
@@ -1615,7 +1615,7 @@
     },
     {
       "id": "014",
-      "category": "nasi-lemak",
+      "category": "add-ons",
       "name": "Sambal Kerang Siham",
       "zh": "叁巴血蛤",
       "prices": [
@@ -1626,7 +1626,7 @@
     },
     {
       "id": "015",
-      "category": "nasi-lemak",
+      "category": "add-ons",
       "name": "Nasi Lemak Sambal (Biasa)",
       "zh": "叁巴椰浆饭",
       "prices": [
@@ -1637,7 +1637,7 @@
     },
     {
       "id": "016",
-      "category": "nasi-lemak",
+      "category": "add-ons",
       "name": "Rendang A5 Wagyu",
       "zh": "仁当A5和牛",
       "prices": [
@@ -1648,7 +1648,7 @@
     },
     {
       "id": "017",
-      "category": "nasi-lemak",
+      "category": "add-ons",
       "name": "Coconut Rice",
       "zh": "椰浆饭",
       "prices": [
@@ -1659,7 +1659,7 @@
     },
     {
       "id": "018",
-      "category": "nasi-lemak",
+      "category": "add-ons",
       "name": "Egg Sunny Side Up",
       "zh": "荷包蛋",
       "prices": [
@@ -2571,6 +2571,50 @@
       "prices": [
         {
           "amount": 4.5
+        }
+      ]
+    },
+    {
+      "id": "N01",
+      "category": "rice",
+      "name": "Nyonya Fried Rice",
+      "zh": "娘惹炒饭",
+      "prices": [
+        {
+          "amount": 13.8
+        }
+      ]
+    },
+    {
+      "id": "N02",
+      "category": "rice",
+      "name": "BB Fried Rice Combo",
+      "zh": "BB炒饭组合",
+      "prices": [
+        {
+          "amount": 26.8
+        }
+      ]
+    },
+    {
+      "id": "N03",
+      "category": "rice",
+      "name": "BB Mee Goreng",
+      "zh": "BB炒面",
+      "prices": [
+        {
+          "amount": 15.8
+        }
+      ]
+    },
+    {
+      "id": "N04",
+      "category": "rice",
+      "name": "Nyonya Fried Rice with Chicken Chop",
+      "zh": "鸡扒娘惹炒饭",
+      "prices": [
+        {
+          "amount": 20.8
         }
       ]
     }

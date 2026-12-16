@@ -16,6 +16,8 @@ export const categories=[
  ['tofu-eggs','Tofu & Egg','豆腐与蛋','Tauhu & Telur','두부 & 달걀','豆腐・卵'],
  ['local-bites-dessert','Local Bites & Dessert','本地小吃与甜品','Snek Tempatan & Pencuci Mulut','현지 간식 & 디저트','ローカル軽食・デザート'],
  ['drinks','Drinks','饮品','Minuman','음료','ドリンク'],
+ ['rice','Rice','饭类','Nasi','밥','ご飯'],
+ ['add-ons','Add On','加点','Tambahan','추가 메뉴','追加メニュー'],
  ['nasi-lemak','Nasi Lemak','椰浆饭','Nasi Lemak','나시 르막','ナシレマ'],
  ['noodles-rice','Noodles','面食','Mi','면','麺料理'],
  ['breakfast','Malaysian Classic Breakfast','马来西亚经典早餐','Sarapan Klasik Malaysia','말레이시아 클래식 아침 메뉴','マレーシアの定番朝食'],
@@ -24,7 +26,7 @@ export const categories=[
 ] as const;
 const outletCategoryOrder={
  sunway:['appetizers','soups','local-delights','sets','chicken','beef','fish','prawns','squid','vegetables','tofu-eggs','local-bites-dessert','drinks'],
- ss2:['nasi-lemak','noodles-rice','breakfast','appetizers','soups','chicken','fish','prawns','squid','vegetables','tofu-eggs','specialty','desserts','drinks'],
+ ss2:['nasi-lemak','add-ons','rice','noodles-rice','breakfast','appetizers','soups','chicken','fish','prawns','squid','vegetables','tofu-eggs','specialty','desserts','drinks'],
 };
 export function menuCategories(outlet:Outlet){return outletCategoryOrder[outlet].map(id=>categories.find(c=>c[0]===id)!)}
 export const allDayNote={en:'All-day menu · Set meals excluded.',zh:'全天供应 · 套餐除外。',ms:'Menu sepanjang hari · Tidak termasuk hidangan set.',ko:'올데이 메뉴 · 세트 메뉴 제외.',ja:'終日メニュー · セットメニューを除く。'};

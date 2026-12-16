@@ -422,5 +422,12 @@
     "height": 666,
     "source": "B03 CURRY TOAST .jpg",
     "objectPosition": "50% 58%"
+  },
+  "D11": {
+    "src": "/assets/menu/dishes/d11.webp",
+    "width": 1000,
+    "height": 666,
+    "source": "D11 MEE SIAM.jpg",
+    "objectPosition": "50% 60%"
   }
 }

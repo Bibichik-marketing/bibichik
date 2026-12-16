@@ -28,7 +28,7 @@ export default function NativeMenu({locale,initialOutlet='sunway'}:{locale:Local
  const items=restaurantMenu(initialOutlet,locale);
  const categories=menuCategories(initialOutlet);
  // Keep links to the previous section names useful after matching the printed categories.
- const aliases:Record<string,string>=initialOutlet==='sunway'?{'nasi-lemak':'local-delights','noodles-rice':'local-delights',extras:'local-delights',breakfast:'local-bites-dessert',desserts:'local-bites-dessert'}:{extras:'nasi-lemak',beef:'specialty'};
+ const aliases:Record<string,string>=initialOutlet==='sunway'?{'nasi-lemak':'local-delights','noodles-rice':'local-delights',extras:'local-delights',breakfast:'local-bites-dessert',desserts:'local-bites-dessert'}:{extras:'add-ons',beef:'specialty'};
  const selected=aliases[requestedCategory]||requestedCategory;
  const category=categories.find(c=>c[0]===selected)||categories[0];
  const availableDrinkCategories=drinkCategories.filter(group=>items.some(item=>item.category==='drinks'&&drinkCategory(item.id,initialOutlet)===group[0]));
