@@ -1,5 +1,5 @@
 'use client';
-import {useState,useSyncExternalStore,type MouseEvent} from 'react';
+import {useEffect,useState,useSyncExternalStore,type MouseEvent} from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import {Search,ArrowDown,ArrowUpRight,ChevronLeft,ChevronRight} from 'lucide-react';
@@ -51,6 +51,9 @@ export default function NativeMenu({locale,initialOutlet='sunway'}:{locale:Local
  const [query,setQuery]=useState('');
  const [drinkSelection,setDrinkSelection]=useState('tea-coffee');
  const [launchPhotoIndex,setLaunchPhotoIndex]=useState(0);
+ useEffect(()=>{
+  launchPhotos.forEach(src=>{const image=new window.Image();image.decoding='async';image.src=src});
+ },[]);
  const requestedCategory=useSyncExternalStore(subscribeToCategory,categorySnapshot,serverCategorySnapshot);
  const ui=menuUI[locale];
  const items=restaurantMenu(initialOutlet,locale);
@@ -101,7 +104,7 @@ export default function NativeMenu({locale,initialOutlet='sunway'}:{locale:Local
    </div>
    {!normalized&&initialOutlet==='sunway'&&category[0]==='local-delights'&&<aside className="web-menu-launch-banner" aria-label={`${launchBanner[locale].eyebrow}: ${launchBanner[locale].title}`}>
     <div className="web-menu-launch-carousel">
-     <div className="web-menu-launch-photo"><Image src={launchPhotos[launchPhotoIndex]} alt={launchBanner[locale].title} width={1086} height={1448} sizes="(max-width: 640px) calc(100vw - 48px), 520px"/></div>
+     <div className="web-menu-launch-photo"><Image src={launchPhotos[launchPhotoIndex]} alt={launchBanner[locale].title} width={1086} height={1448} sizes="(max-width: 640px) calc(100vw - 48px), 520px" unoptimized loading="eager" decoding="async" draggable={false}/></div>
      <div className="web-menu-carousel-controls">
       <button type="button" aria-label={launchCarouselLabels[locale].previous} onClick={()=>setLaunchPhotoIndex(index=>(index+launchPhotos.length-1)%launchPhotos.length)}><ChevronLeft size={19}/></button>
       <div className="web-menu-carousel-dots" role="group" aria-label={launchBanner[locale].title}>
