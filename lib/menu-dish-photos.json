@@ -429,5 +429,60 @@
     "height": 666,
     "source": "D11 MEE SIAM.jpg",
     "objectPosition": "50% 60%"
+  },
+  "V01": {
+    "src": "/assets/menu/dishes/vegetarian/v05.webp",
+    "width": 1000,
+    "height": 750,
+    "source": "Char Kuey Teow.png"
+  },
+  "V02": {
+    "src": "/assets/menu/dishes/vegetarian/v04.webp",
+    "width": 1000,
+    "height": 750,
+    "source": "Mee Goreng.png"
+  },
+  "V03": {
+    "src": "/assets/menu/dishes/vegetarian/v06.webp",
+    "width": 1000,
+    "height": 750,
+    "source": "Fried Rice.png"
+  },
+  "V04": {
+    "src": "/assets/menu/dishes/vegetarian/v07.webp",
+    "width": 1000,
+    "height": 750,
+    "source": "Egg belanda.png"
+  },
+  "V05": {
+    "src": "/assets/menu/dishes/vegetarian/v08.webp",
+    "width": 1000,
+    "height": 750,
+    "source": "Omellete.png"
+  },
+  "V06": {
+    "src": "/assets/menu/dishes/vegetarian/v01.webp",
+    "width": 1000,
+    "height": 750,
+    "source": "Stir fried cabbage.png"
+  },
+  "V07": {
+    "src": "/assets/menu/dishes/vegetarian/v02.webp",
+    "width": 1000,
+    "height": 750,
+    "source": "Kangkung.png"
+  },
+  "V08": {
+    "src": "/assets/menu/dishes/vegetarian/v03.webp",
+    "width": 1000,
+    "height": 750,
+    "source": "Paku Pakis.png"
+  },
+  "D21": {
+    "src": "/assets/menu/featured/nyonya-dry-laksa-ulam.jpg",
+    "width": 1448,
+    "height": 1086,
+    "source": "Dry Laksa (updated).png",
+    "objectPosition": "center center"
   }
 }

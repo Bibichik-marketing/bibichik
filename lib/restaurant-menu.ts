@@ -16,6 +16,8 @@ export const categories=[
  ['tofu-eggs','Tofu & Egg','豆腐与蛋','Tauhu & Telur','두부 & 달걀','豆腐・卵'],
  ['local-bites-dessert','Local Bites & Dessert','本地小吃与甜品','Snek Tempatan & Pencuci Mulut','현지 간식 & 디저트','ローカル軽食・デザート'],
  ['drinks','Drinks','饮品','Minuman','음료','ドリンク'],
+ ['vegetarian','Vegetarian','素食','Vegetarian','채식 메뉴','ベジタリアン'],
+ ['kids-meal','Kids Meal','儿童餐','Menu Kanak-kanak','키즈 메뉴','お子様メニュー'],
  ['rice','Rice','饭类','Nasi','밥','ご飯'],
  ['add-ons','Add On','加点','Tambahan','추가 메뉴','追加メニュー'],
  ['nasi-lemak','Nasi Lemak','椰浆饭','Nasi Lemak','나시 르막','ナシレマ'],
@@ -25,7 +27,7 @@ export const categories=[
  ['desserts','Dessert','甜品','Pencuci Mulut','디저트','デザート'],
 ] as const;
 const outletCategoryOrder={
- sunway:['appetizers','soups','local-delights','sets','chicken','beef','fish','prawns','squid','vegetables','tofu-eggs','local-bites-dessert','drinks'],
+ sunway:['appetizers','soups','local-delights','sets','chicken','beef','fish','prawns','squid','vegetables','tofu-eggs','local-bites-dessert','vegetarian','kids-meal','drinks'],
  ss2:['nasi-lemak','add-ons','rice','noodles-rice','breakfast','appetizers','soups','chicken','fish','prawns','squid','vegetables','tofu-eggs','specialty','desserts','drinks'],
 };
 export function menuCategories(outlet:Outlet){return outletCategoryOrder[outlet].map(id=>categories.find(c=>c[0]===id)!)}

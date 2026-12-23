@@ -1079,6 +1079,127 @@
       ]
     },
     {
+      "id": "V01",
+      "category": "vegetarian",
+      "name": "Char Kuey Teow (Vegetarian)",
+      "zh": "素炒粿条",
+      "prices": [
+        {
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "V02",
+      "category": "vegetarian",
+      "name": "Mee Goreng (Vegetarian)",
+      "zh": "素炒面",
+      "prices": [
+        {
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "V03",
+      "category": "vegetarian",
+      "name": "Vegetarian Fried Rice",
+      "zh": "素炒饭",
+      "prices": [
+        {
+          "amount": 15
+        }
+      ]
+    },
+    {
+      "id": "V04",
+      "category": "vegetarian",
+      "name": "Egg Belanda (Vegetarian)",
+      "zh": "素荷兰蛋",
+      "prices": [
+        {
+          "amount": 23
+        }
+      ]
+    },
+    {
+      "id": "V05",
+      "category": "vegetarian",
+      "name": "Choipo Egg (Vegetarian)",
+      "zh": "素菜脯蛋",
+      "prices": [
+        {
+          "amount": 16
+        }
+      ]
+    },
+    {
+      "id": "V06",
+      "category": "vegetarian",
+      "name": "Stir Fried Cabbage (Vegetarian)",
+      "zh": "素炒包菜",
+      "prices": [
+        {
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "V07",
+      "category": "vegetarian",
+      "name": "Kangkung (Vegetarian)",
+      "zh": "素炒空心菜",
+      "prices": [
+        {
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "V08",
+      "category": "vegetarian",
+      "name": "Paku Pakis (Vegetarian)",
+      "zh": "素炒蕨菜",
+      "prices": [
+        {
+          "amount": 23
+        }
+      ]
+    },
+    {
+      "id": "Y01",
+      "category": "kids-meal",
+      "name": "Kids Fried Rice",
+      "zh": "儿童炒饭",
+      "prices": [
+        {
+          "amount": 15.9
+        }
+      ]
+    },
+    {
+      "id": "Y02",
+      "category": "kids-meal",
+      "name": "Kids Bolognese Spaghetti",
+      "zh": "儿童肉酱意大利面",
+      "prices": [
+        {
+          "amount": 15.9
+        }
+      ]
+    },
+    {
+      "id": "D21",
+      "category": "local-delights",
+      "name": "Nyonya Dry Laksa Ulam",
+      "zh": "娘惹干叻沙乌兰",
+      "prices": [
+        {
+          "amount": 23.9
+        }
+      ]
+    },
+    {
       "id": "P01",
       "category": "drinks",
       "name": "Kopi",
@@ -4065,6 +4186,83 @@
           "amount": 88
         }
       ]
+    },
+    {
+      "id": "V01",
+      "category": "vegetarian",
+      "name": "Char Kuey Teow (Vegetarian)",
+      "zh": "素炒粿条",
+      "prices": [{"amount": 16}]
+    },
+    {
+      "id": "V02",
+      "category": "vegetarian",
+      "name": "Mee Goreng (Vegetarian)",
+      "zh": "素炒面",
+      "prices": [{"amount": 16}]
+    },
+    {
+      "id": "V03",
+      "category": "vegetarian",
+      "name": "Vegetarian Fried Rice",
+      "zh": "素炒饭",
+      "prices": [{"amount": 15}]
+    },
+    {
+      "id": "V04",
+      "category": "vegetarian",
+      "name": "Egg Belanda (Vegetarian)",
+      "zh": "素荷兰蛋",
+      "prices": [{"amount": 23}]
+    },
+    {
+      "id": "V05",
+      "category": "vegetarian",
+      "name": "Choipo Egg (Vegetarian)",
+      "zh": "素菜脯蛋",
+      "prices": [{"amount": 16}]
+    },
+    {
+      "id": "V06",
+      "category": "vegetarian",
+      "name": "Stir Fried Cabbage (Vegetarian)",
+      "zh": "素炒包菜",
+      "prices": [{"amount": 20}]
+    },
+    {
+      "id": "V07",
+      "category": "vegetarian",
+      "name": "Kangkung (Vegetarian)",
+      "zh": "素炒空心菜",
+      "prices": [{"amount": 20}]
+    },
+    {
+      "id": "V08",
+      "category": "vegetarian",
+      "name": "Paku Pakis (Vegetarian)",
+      "zh": "素炒蕨菜",
+      "prices": [{"amount": 23}]
+    },
+    {
+      "id": "Y01",
+      "category": "kids-meal",
+      "name": "Kids Fried Rice",
+      "zh": "儿童炒饭",
+      "prices": [{"amount": 15.9}]
+    },
+    {
+      "id": "Y02",
+      "category": "kids-meal",
+      "name": "Kids Bolognese Spaghetti",
+      "zh": "儿童肉酱意大利面",
+      "prices": [{"amount": 15.9}]
+    },
+    {
+      "id": "D21",
+      "category": "local-delights",
+      "name": "Nyonya Dry Laksa Ulam",
+      "zh": "娘惹干叻沙乌兰",
+      "prices": [{"amount": 23.9}]
     }
   ]
 }

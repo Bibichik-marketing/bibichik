@@ -13,6 +13,6 @@ const ss2Aliases:Record<string,string>={
 export function originalMenuNote(item:MenuItem,outlet:Outlet,locale:Locale):string|undefined{
  if(locale!=='ko'&&locale!=='ja')return undefined;
  // SS2 uses its own item codes. Reuse a source note only for the same dish.
- const note=outlet==='sunway'?notes[item.id]:notes[ss2Aliases[item.id]]||matchingNotes.get(normalize(item.name));
+ const note=outlet==='sunway'?notes[item.id]:notes[item.id]||notes[ss2Aliases[item.id]]||matchingNotes.get(normalize(item.name));
  return note?.[locale];
 }
