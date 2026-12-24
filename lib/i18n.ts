@@ -42,6 +42,20 @@ description:'Discover Malaysian Nyonya and Peranakan cuisine at BiBiChik, with r
 
 export function pathFor(locale:Locale,path:string){const normalized=path.replace(/\/+$/,'');if(normalized==='/menu/163'&&locale!=='ja'&&locale!=='ko')path='/menu';if((normalized==='/menu/lunch'||normalized==='/menu/dinner')&&(locale==='ja'||locale==='ko'))path='/menu/163';return `/${locale}${path==='/'?'/':`${path.replace(/\/+$/,'')}/`}`}
 export function localeFromPath(path:string):Locale {const candidate=path.split('/')[1];return locales.includes(candidate as Locale)?candidate as Locale:'en'}
+export function localeFromAcceptLanguage(header:string|null):Locale{
+ if(!header)return 'en';
+ const candidates=header.split(',').map((entry,index)=>{
+  const [tag,...params]=entry.trim().split(';');
+  const qParam=params.find(param=>param.trim().startsWith('q='));
+  const q=qParam?Number(qParam.trim().slice(2)):1;
+  return {tag:tag.toLowerCase(),q:Number.isFinite(q)?q:0,index};
+ }).filter(candidate=>candidate.q>0).sort((a,b)=>b.q-a.q||a.index-b.index);
+ for(const {tag} of candidates){
+  const language=tag.split('-')[0];
+  if(locales.includes(language as Locale))return language as Locale;
+ }
+ return 'en';
+}
 export function lines(value:string){return value.split('|')}
 const descriptions:Record<Locale,Record<string,string>>={
   en:{'/':'Discover Nyonya and Peranakan cuisine at BiBiChik in SS2, Petaling Jaya and Sunway 163, Mont Kiara. Explore our all-day menu.','/what-is-nyonya':'What does Nyonya mean? Explore the history of Nyonya and Baba, Chinese Peranakan culture, and the origins of Nyonya cuisine in Southeast Asia.','/our-story':'Discover the Nyonya traditions, family recipes and Malaysian food culture behind BiBiChik.','/our-flavours':'Explore the spices, herbs and local ingredients that shape BiBiChik’s Malaysian Nyonya flavours.','/menu':'Browse BiBiChik’s menus of Malaysian Nyonya favourites at Sunway 163 Mall and SS2.','/menu/lunch':'Browse BiBiChik’s all-day menu by category, with dish photos and prices. Set meals excluded.','/menu/dinner':'Explore the original BiBiChik dinner menu, page by page.','/visit-us':'Find BiBiChik at Sunway 163 Mall in Mont Kiara or SS2 in Petaling Jaya, with addresses and opening hours.','/privacy':'Read BiBiChik’s current website privacy information.','/terms':'Read the terms and website information for BiBiChik.'},
