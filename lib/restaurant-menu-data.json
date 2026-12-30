@@ -1444,11 +1444,11 @@
       "prices": [
         {
           "label": "Hot",
-          "amount": 7
+          "amount": 6.5
         },
         {
           "label": "Cold",
-          "amount": 6.5
+          "amount": 7
         }
       ]
     },
@@ -1504,11 +1504,11 @@
       "prices": [
         {
           "label": "Hot",
-          "amount": 7
+          "amount": 6.5
         },
         {
           "label": "Cold",
-          "amount": 6.5
+          "amount": 7
         }
       ]
     },
@@ -3998,11 +3998,11 @@
       "prices": [
         {
           "label": "Hot",
-          "amount": 7
+          "amount": 6.5
         },
         {
           "label": "Cold",
-          "amount": 6.5
+          "amount": 7
         }
       ]
     },
@@ -4058,11 +4058,11 @@
       "prices": [
         {
           "label": "Hot",
-          "amount": 7
+          "amount": 6.5
         },
         {
           "label": "Cold",
-          "amount": 6.5
+          "amount": 7
         }
       ]
     },

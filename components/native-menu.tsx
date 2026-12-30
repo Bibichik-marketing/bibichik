@@ -91,7 +91,7 @@ export default function NativeMenu({locale,initialOutlet='sunway'}:{locale:Local
     <span>{outlet==='sunway'?'Sunway 163 Mall':'SS2, Petaling Jaya'}</span><ArrowUpRight size={18}/>
    </Link>)}
   </nav>
-  <p className="web-menu-all-day">{allDayNote[locale]}</p>
+  {initialOutlet==='sunway'&&<p className="web-menu-all-day">{allDayNote[locale]}</p>}
   <div className="web-menu-global-search">
     <label className="web-menu-search"><Search size={18} aria-hidden="true"/><span className="sr-only">{searchLabels[locale]}</span><input type="search" placeholder={searchLabels[locale]} value={query} onChange={e=>setQuery(e.target.value)}/></label>
   </div>
